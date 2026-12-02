@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-01T23:31:38.156Z",
+  "syncedAt": "2026-12-02T20:30:44.965Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
-      "calls": 194,
-      "talkTimeMinutes": 198,
-      "manualSms": 438,
-      "autoSms": 214,
+      "calls": 196,
+      "talkTimeMinutes": 202,
+      "manualSms": 442,
+      "autoSms": 216,
       "manualEmail": 98,
-      "autoEmail": 2560,
+      "autoEmail": 2562,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -1561,6 +1561,14 @@
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 4
+        },
+        {
+          "date": "2026-12-02",
+          "calls": 2,
+          "manualSms": 4,
+          "autoSms": 2,
+          "manualEmail": 0,
+          "autoEmail": 2
         }
       ],
       "opportunities": [
@@ -17167,10 +17175,7 @@
               "email": "daisy@ushomegirl.com",
               "phone": "+19158209504",
               "tags": [
-                "smc",
-                "goget'em - diy",
-                "ggtc onboarding call scheduled",
-                "gogetem affiliate"
+                "goget'em canceled"
               ],
               "attributed": true
             }
@@ -17182,10 +17187,7 @@
             "email": "daisy@ushomegirl.com",
             "phone": "+19158209504",
             "tags": [
-              "smc",
-              "goget'em - diy",
-              "ggtc onboarding call scheduled",
-              "gogetem affiliate"
+              "goget'em canceled"
             ],
             "score": []
           },
@@ -20117,22 +20119,51 @@
           "name": "Galina Iancu",
           "monetaryValue": 0,
           "pipelineId": "4ODbBsC9MIjSBtnIOETl",
-          "pipelineStageId": "233ce536-6c9a-43f6-b88b-773a2086f7a5",
-          "pipelineStageUId": "233ce536-6c9a-43f6-b88b-773a2086f7a5",
+          "pipelineStageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
+          "pipelineStageUId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
           "assignedTo": "C7PplofCN88pv8MTTiZT",
           "status": "open",
-          "source": null,
+          "source": "email",
           "lastStatusChangeAt": "2026-02-27T20:03:52.922Z",
-          "lastStageChangeAt": "2026-04-24T16:03:31.396Z",
+          "lastStageChangeAt": "2026-12-02T16:26:35.854Z",
           "createdAt": "2026-02-27T20:03:52.922Z",
-          "updatedAt": "2026-04-24T16:03:31.416Z",
+          "updatedAt": "2026-12-02T16:26:35.927Z",
           "forecastProbability": null,
-          "effectiveProbability": 68.75,
+          "effectiveProbability": 43.75,
           "contactId": "fexfbd906IW8X7hXkv9f",
           "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
           "customFields": [],
           "lostReasonId": null,
           "followers": [],
+          "stageTime": {
+            "stages": [
+              {
+                "totalTimeSpentMs": 19182184458,
+                "lastEventStartTime": 1777046611396,
+                "stageId": "233ce536-6c9a-43f6-b88b-773a2086f7a5",
+                "eventCount": 1,
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "lastEventId": "EbIQ0Kv9tbvJPXyjkMBg:233ce536-6c9a-43f6-b88b-773a2086f7a5:1796228795854",
+                "lastEventTimeSpentMs": 19182184458,
+                "lastEventEndTime": 1796228795854
+              },
+              {
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "currentVirtualStart": 1796228795854,
+                "lastEventStartTime": 1796228795854,
+                "stageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46"
+              }
+            ],
+            "currentStage": {
+              "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+              "closedMs": 0,
+              "stageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
+              "enteredAt": 1796228795854,
+              "virtualStart": 1796228795854
+            },
+            "totalTimeSpentMs": 19182184458,
+            "eventCount": 1
+          },
           "relations": [
             {
               "associationId": "OPPORTUNITIES_CONTACTS_ASSOCIATION",
@@ -20153,7 +20184,8 @@
                 "niche-finder-paid",
                 "niche-finder",
                 "quiz-started",
-                "2027-checklist-submitted"
+                "2027-checklist-submitted",
+                "lead called"
               ],
               "attributed": true
             }
@@ -20172,7 +20204,8 @@
               "niche-finder-paid",
               "niche-finder",
               "quiz-started",
-              "2027-checklist-submitted"
+              "2027-checklist-submitted",
+              "lead called"
             ],
             "score": []
           },
@@ -20182,14 +20215,10 @@
           ],
           "attributions": [
             {
-              "pageUrl": "https://api.leadconnectorhq.com/widget/bookings/ggtc-intro-call-natalia",
-              "utmSessionSource": "Direct traffic",
+              "utmSessionSource": "Social media",
               "isLast": true,
-              "ip": "2a09:bac3:9d20:31e1::4f8:65",
-              "medium": "calendar",
-              "mediumId": "vn5ozDQQe0DQUJYuEw9b",
-              "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Mobile/15E148 Safari/604.1",
-              "url": "https://api.leadconnectorhq.com/widget/bookings/ggtc-intro-call-natalia"
+              "medium": "instagram",
+              "mediumId": "7228311693870735"
             }
           ]
         },
@@ -79530,20 +79559,22 @@
           "deleted": false
         },
         {
-          "appointmentStatus": "confirmed",
-          "appoinmentStatus": "confirmed",
-          "statusId": "noajVfGIH8TGrjfQ6B3m",
-          "state": "active",
+          "appointmentStatus": "cancelled",
+          "appoinmentStatus": "cancelled",
+          "statusId": "6VsKZtt6oig3uQIvXet4",
+          "state": "cancelled",
           "assignedUserId": "C7PplofCN88pv8MTTiZT",
-          "address": "https://zoom.us/j/6684356793",
+          "address": "",
           "calendarId": "vEq9SEudnxMCXs4c7bJk",
           "contactId": "nHwap2JR4P6YeW7KKvs0",
           "dateAdded": "2026-11-16T16:36:04.000Z",
-          "dateUpdated": "2026-11-24T22:01:27.000Z",
-          "endTime": "2026-12-17T15:30:00-05:00",
+          "dateUpdated": "2026-12-02T15:21:11.000Z",
+          "endTime": "2027-01-11T16:30:00-05:00",
           "id": "dyrOiZ01TogxyVMtxGhy",
           "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
-          "startTime": "2026-12-17T15:00:00-05:00",
+          "notes": "",
+          "description": "",
+          "startTime": "2027-01-11T16:00:00-05:00",
           "title": "1:1 Check-in Call GoGet'Em Community",
           "assignedResources": [],
           "isRecurring": false,
@@ -79558,16 +79589,22 @@
               "lastName": "Cash",
               "email": "cx5learn@gmail.com",
               "phone": "+18065007210"
-            }
+            },
+            "cancellationReason": "will be out out of town "
           },
           "deleted": false,
-          "rescheduledAt": "2026-11-24T22:01:27.000Z"
+          "rescheduledAt": "2026-12-02T15:20:23.000Z"
         }
       ],
       "conversationsAll": [
         {
+          "id": "xJBmuq6cAoiW3j2IZgld",
+          "lastMessageDate": 1796238009396,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "zGlAXBRwjA3rdFHw9YkH",
-          "lastMessageDate": 1796163860073,
+          "lastMessageDate": 1796228816883,
           "type": "TYPE_PHONE"
         },
         {
@@ -79763,11 +79800,6 @@
         {
           "id": "6UZ9c8jkpRLzP3lRbusZ",
           "lastMessageDate": 1796051078534,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "xJBmuq6cAoiW3j2IZgld",
-          "lastMessageDate": 1796051075054,
           "type": "TYPE_PHONE"
         },
         {
@@ -80066,8 +80098,13 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "xJBmuq6cAoiW3j2IZgld",
+          "lastMessageDate": 1796238009396,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "zGlAXBRwjA3rdFHw9YkH",
-          "lastMessageDate": 1796163860073,
+          "lastMessageDate": 1796228816883,
           "type": "TYPE_PHONE"
         },
         {
@@ -80263,11 +80300,6 @@
         {
           "id": "6UZ9c8jkpRLzP3lRbusZ",
           "lastMessageDate": 1796051078534,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "xJBmuq6cAoiW3j2IZgld",
-          "lastMessageDate": 1796051075054,
           "type": "TYPE_PHONE"
         },
         {
