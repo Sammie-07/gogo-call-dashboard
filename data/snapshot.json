@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-02T20:30:44.965Z",
+  "syncedAt": "2026-12-03T20:54:19.579Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
       "calls": 196,
       "talkTimeMinutes": 202,
-      "manualSms": 442,
-      "autoSms": 216,
+      "manualSms": 446,
+      "autoSms": 218,
       "manualEmail": 98,
-      "autoEmail": 2562,
+      "autoEmail": 2608,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -1176,7 +1176,7 @@
           "manualSms": 12,
           "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 28
+          "autoEmail": 26
         },
         {
           "date": "2026-10-07",
@@ -1568,7 +1568,15 @@
           "manualSms": 4,
           "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 2
+          "autoEmail": 4
+        },
+        {
+          "date": "2026-12-03",
+          "calls": 0,
+          "manualSms": 4,
+          "autoSms": 2,
+          "manualEmail": 0,
+          "autoEmail": 46
         }
       ],
       "opportunities": [
@@ -5158,11 +5166,11 @@
               "primary": true,
               "objectKey": "contact",
               "recordId": "qXZetRaPFEG9a7FUWEW5",
-              "fullName": "Shreed P",
-              "contactName": "Shreed P",
+              "fullName": "Shreed Test",
+              "contactName": "Shreed Test",
               "companyName": null,
               "email": "emarketingkingsofficial@gmail.com",
-              "phone": "+15803692356",
+              "phone": "+912341234567",
               "tags": [
                 "5daylive",
                 "circle_active_member",
@@ -5184,10 +5192,10 @@
           ],
           "contact": {
             "id": "qXZetRaPFEG9a7FUWEW5",
-            "name": "Shreed P",
+            "name": "Shreed Test",
             "companyName": null,
             "email": "emarketingkingsofficial@gmail.com",
-            "phone": "+15803692356",
+            "phone": "+912341234567",
             "tags": [
               "5daylive",
               "circle_active_member",
@@ -79535,11 +79543,11 @@
           "calendarId": "8kLbo3OukoeNXebq8B4b",
           "contactId": "pENJO6Ema8R58REUTUaW",
           "dateAdded": "2026-12-01T01:51:20.000Z",
-          "dateUpdated": "2026-12-01T01:51:20.000Z",
-          "endTime": "2026-12-03T16:00:00-05:00",
+          "dateUpdated": "2026-12-03T19:46:57.000Z",
+          "endTime": "2026-12-17T16:00:00-05:00",
           "id": "0DK3sSXJcGMwxXXcA7CZ",
           "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
-          "startTime": "2026-12-03T15:00:00-05:00",
+          "startTime": "2026-12-17T15:00:00-05:00",
           "title": "GGTC Onboarding Call - Krystal Diaz",
           "assignedResources": [],
           "isRecurring": false,
@@ -79556,7 +79564,8 @@
               "phone": "+13059008245"
             }
           },
-          "deleted": false
+          "deleted": false,
+          "rescheduledAt": "2026-12-03T19:46:56.000Z"
         },
         {
           "appointmentStatus": "cancelled",
@@ -79598,8 +79607,138 @@
       ],
       "conversationsAll": [
         {
+          "id": "0sLB4mP9Siw9LUHGNOaq",
+          "lastMessageDate": 1796327221795,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "xJBmuq6cAoiW3j2IZgld",
-          "lastMessageDate": 1796238009396,
+          "lastMessageDate": 1796324502112,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "HS9GFcdqfEyV4myBBEcW",
+          "lastMessageDate": 1796312416809,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "AwhmioEaFSiIl2DYBJ9F",
+          "lastMessageDate": 1796311835864,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "PGnWj4FLQK4GhutfMcJJ",
+          "lastMessageDate": 1796311833850,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "UXYwG3wPE2jY6WfcRqRU",
+          "lastMessageDate": 1796311833680,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "A2Y11V8LyqwwErldhYE3",
+          "lastMessageDate": 1796311832832,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "3evaZwNeqrCfzbrQgwbu",
+          "lastMessageDate": 1796311832394,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "ySFkLNdIM5ECdlcmk4XN",
+          "lastMessageDate": 1796311829090,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "6D3GUrNOooMRf322kPow",
+          "lastMessageDate": 1796311829066,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "Pkq82uO7uYaDXScNFwQg",
+          "lastMessageDate": 1796311826864,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "XX0p8GkPXiPUnlLSFgBC",
+          "lastMessageDate": 1796311824873,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "PvoFIGw9TIVVSM3RIoJj",
+          "lastMessageDate": 1796311821105,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "sdr4JrcETVuWuFoCaEWS",
+          "lastMessageDate": 1796311820953,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "KJdKyD60yumGskvtVi4C",
+          "lastMessageDate": 1796311816824,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "KozEW9zny8do5lD7DnHU",
+          "lastMessageDate": 1796311811271,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "T6wQUs9h0OIv8WKiyj3I",
+          "lastMessageDate": 1796311810658,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "kjcLjeKjclzkzInWqBqB",
+          "lastMessageDate": 1796311805446,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "9fRpEFAjNWWjLbh8Y8e1",
+          "lastMessageDate": 1796311804935,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "XdPWRucfEW96nwkLERhF",
+          "lastMessageDate": 1796311804570,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "eyvnF15OBbzaCfxLvDN8",
+          "lastMessageDate": 1796311803885,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "LEZHWcsCWjQqgdch7Wrk",
+          "lastMessageDate": 1796311803149,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "fsddbsNRCui1RBlvnTg8",
+          "lastMessageDate": 1796311802830,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "HPKiaE67G3sPOvoqxO9D",
+          "lastMessageDate": 1796307323413,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "KHRW5tErGPbvBL8tDZwv",
+          "lastMessageDate": 1796305951589,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "MVln42pokSmVr0TBNj24",
+          "lastMessageDate": 1796303167667,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "qTAMsHOZ9fYSRo4Jw5xt",
+          "lastMessageDate": 1796245018052,
           "type": "TYPE_PHONE"
         },
         {
@@ -79608,28 +79747,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "KHRW5tErGPbvBL8tDZwv",
-          "lastMessageDate": 1796158885075,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "4OZvGFu9QVDPtZCRVGDV",
           "lastMessageDate": 1796156614772,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "MVln42pokSmVr0TBNj24",
-          "lastMessageDate": 1796153581507,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "T6wQUs9h0OIv8WKiyj3I",
-          "lastMessageDate": 1796145918211,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "XdPWRucfEW96nwkLERhF",
-          "lastMessageDate": 1796136376395,
           "type": "TYPE_PHONE"
         },
         {
@@ -79648,53 +79767,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "UXYwG3wPE2jY6WfcRqRU",
-          "lastMessageDate": 1796077404414,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "9fRpEFAjNWWjLbh8Y8e1",
-          "lastMessageDate": 1796076888726,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "6D3GUrNOooMRf322kPow",
-          "lastMessageDate": 1796076501850,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "A2Y11V8LyqwwErldhYE3",
-          "lastMessageDate": 1796076228458,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "PvoFIGw9TIVVSM3RIoJj",
-          "lastMessageDate": 1796076012552,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "kjcLjeKjclzkzInWqBqB",
-          "lastMessageDate": 1796075805507,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "KozEW9zny8do5lD7DnHU",
-          "lastMessageDate": 1796075202967,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "Pkq82uO7uYaDXScNFwQg",
-          "lastMessageDate": 1796075202655,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "igFsirsUqRFuYQSTVAJX",
           "lastMessageDate": 1796075199658,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "XX0p8GkPXiPUnlLSFgBC",
-          "lastMessageDate": 1796075198473,
           "type": "TYPE_PHONE"
         },
         {
@@ -79703,58 +79777,13 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "3evaZwNeqrCfzbrQgwbu",
-          "lastMessageDate": 1796074921162,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "fsddbsNRCui1RBlvnTg8",
-          "lastMessageDate": 1796074074313,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "KJdKyD60yumGskvtVi4C",
-          "lastMessageDate": 1796073425887,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "S9qmOHRUHY58Yzmq12o6",
           "lastMessageDate": 1796072332428,
           "type": "TYPE_PHONE"
         },
         {
-          "id": "LEZHWcsCWjQqgdch7Wrk",
-          "lastMessageDate": 1796071639455,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "PGnWj4FLQK4GhutfMcJJ",
-          "lastMessageDate": 1796071621350,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "eyvnF15OBbzaCfxLvDN8",
-          "lastMessageDate": 1796071311316,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "AwhmioEaFSiIl2DYBJ9F",
-          "lastMessageDate": 1796069579425,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "ySFkLNdIM5ECdlcmk4XN",
-          "lastMessageDate": 1796068908308,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "9Ltz4AOv3BMAeXApzIr6",
           "lastMessageDate": 1796067416969,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "sdr4JrcETVuWuFoCaEWS",
-          "lastMessageDate": 1796065866847,
           "type": "TYPE_PHONE"
         },
         {
@@ -79878,21 +79907,6 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "HS9GFcdqfEyV4myBBEcW",
-          "lastMessageDate": 1795795231415,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "HPKiaE67G3sPOvoqxO9D",
-          "lastMessageDate": 1795702505034,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "qTAMsHOZ9fYSRo4Jw5xt",
-          "lastMessageDate": 1795640215823,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "ezh1iZvfN7cbdbR3Mbj6",
           "lastMessageDate": 1795444365166,
           "type": "TYPE_PHONE"
@@ -79900,11 +79914,6 @@
         {
           "id": "fzaG8my8JKeh6xiUNrOs",
           "lastMessageDate": 1795444108092,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "0sLB4mP9Siw9LUHGNOaq",
-          "lastMessageDate": 1795273727814,
           "type": "TYPE_PHONE"
         },
         {
@@ -80098,8 +80107,138 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "0sLB4mP9Siw9LUHGNOaq",
+          "lastMessageDate": 1796327221795,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "xJBmuq6cAoiW3j2IZgld",
-          "lastMessageDate": 1796238009396,
+          "lastMessageDate": 1796324502112,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "HS9GFcdqfEyV4myBBEcW",
+          "lastMessageDate": 1796312416809,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "AwhmioEaFSiIl2DYBJ9F",
+          "lastMessageDate": 1796311835864,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "PGnWj4FLQK4GhutfMcJJ",
+          "lastMessageDate": 1796311833850,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "UXYwG3wPE2jY6WfcRqRU",
+          "lastMessageDate": 1796311833680,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "A2Y11V8LyqwwErldhYE3",
+          "lastMessageDate": 1796311832832,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "3evaZwNeqrCfzbrQgwbu",
+          "lastMessageDate": 1796311832394,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "ySFkLNdIM5ECdlcmk4XN",
+          "lastMessageDate": 1796311829090,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "6D3GUrNOooMRf322kPow",
+          "lastMessageDate": 1796311829066,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "Pkq82uO7uYaDXScNFwQg",
+          "lastMessageDate": 1796311826864,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "XX0p8GkPXiPUnlLSFgBC",
+          "lastMessageDate": 1796311824873,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "PvoFIGw9TIVVSM3RIoJj",
+          "lastMessageDate": 1796311821105,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "sdr4JrcETVuWuFoCaEWS",
+          "lastMessageDate": 1796311820953,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "KJdKyD60yumGskvtVi4C",
+          "lastMessageDate": 1796311816824,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "KozEW9zny8do5lD7DnHU",
+          "lastMessageDate": 1796311811271,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "T6wQUs9h0OIv8WKiyj3I",
+          "lastMessageDate": 1796311810658,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "kjcLjeKjclzkzInWqBqB",
+          "lastMessageDate": 1796311805446,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "9fRpEFAjNWWjLbh8Y8e1",
+          "lastMessageDate": 1796311804935,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "XdPWRucfEW96nwkLERhF",
+          "lastMessageDate": 1796311804570,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "eyvnF15OBbzaCfxLvDN8",
+          "lastMessageDate": 1796311803885,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "LEZHWcsCWjQqgdch7Wrk",
+          "lastMessageDate": 1796311803149,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "fsddbsNRCui1RBlvnTg8",
+          "lastMessageDate": 1796311802830,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "HPKiaE67G3sPOvoqxO9D",
+          "lastMessageDate": 1796307323413,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "KHRW5tErGPbvBL8tDZwv",
+          "lastMessageDate": 1796305951589,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "MVln42pokSmVr0TBNj24",
+          "lastMessageDate": 1796303167667,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "qTAMsHOZ9fYSRo4Jw5xt",
+          "lastMessageDate": 1796245018052,
           "type": "TYPE_PHONE"
         },
         {
@@ -80108,28 +80247,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "KHRW5tErGPbvBL8tDZwv",
-          "lastMessageDate": 1796158885075,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "4OZvGFu9QVDPtZCRVGDV",
           "lastMessageDate": 1796156614772,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "MVln42pokSmVr0TBNj24",
-          "lastMessageDate": 1796153581507,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "T6wQUs9h0OIv8WKiyj3I",
-          "lastMessageDate": 1796145918211,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "XdPWRucfEW96nwkLERhF",
-          "lastMessageDate": 1796136376395,
           "type": "TYPE_PHONE"
         },
         {
@@ -80148,53 +80267,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "UXYwG3wPE2jY6WfcRqRU",
-          "lastMessageDate": 1796077404414,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "9fRpEFAjNWWjLbh8Y8e1",
-          "lastMessageDate": 1796076888726,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "6D3GUrNOooMRf322kPow",
-          "lastMessageDate": 1796076501850,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "A2Y11V8LyqwwErldhYE3",
-          "lastMessageDate": 1796076228458,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "PvoFIGw9TIVVSM3RIoJj",
-          "lastMessageDate": 1796076012552,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "kjcLjeKjclzkzInWqBqB",
-          "lastMessageDate": 1796075805507,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "KozEW9zny8do5lD7DnHU",
-          "lastMessageDate": 1796075202967,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "Pkq82uO7uYaDXScNFwQg",
-          "lastMessageDate": 1796075202655,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "igFsirsUqRFuYQSTVAJX",
           "lastMessageDate": 1796075199658,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "XX0p8GkPXiPUnlLSFgBC",
-          "lastMessageDate": 1796075198473,
           "type": "TYPE_PHONE"
         },
         {
@@ -80203,58 +80277,13 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "3evaZwNeqrCfzbrQgwbu",
-          "lastMessageDate": 1796074921162,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "fsddbsNRCui1RBlvnTg8",
-          "lastMessageDate": 1796074074313,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "KJdKyD60yumGskvtVi4C",
-          "lastMessageDate": 1796073425887,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "S9qmOHRUHY58Yzmq12o6",
           "lastMessageDate": 1796072332428,
           "type": "TYPE_PHONE"
         },
         {
-          "id": "LEZHWcsCWjQqgdch7Wrk",
-          "lastMessageDate": 1796071639455,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "PGnWj4FLQK4GhutfMcJJ",
-          "lastMessageDate": 1796071621350,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "eyvnF15OBbzaCfxLvDN8",
-          "lastMessageDate": 1796071311316,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "AwhmioEaFSiIl2DYBJ9F",
-          "lastMessageDate": 1796069579425,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "ySFkLNdIM5ECdlcmk4XN",
-          "lastMessageDate": 1796068908308,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "9Ltz4AOv3BMAeXApzIr6",
           "lastMessageDate": 1796067416969,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "sdr4JrcETVuWuFoCaEWS",
-          "lastMessageDate": 1796065866847,
           "type": "TYPE_PHONE"
         },
         {
@@ -80378,21 +80407,6 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "HS9GFcdqfEyV4myBBEcW",
-          "lastMessageDate": 1795795231415,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "HPKiaE67G3sPOvoqxO9D",
-          "lastMessageDate": 1795702505034,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "qTAMsHOZ9fYSRo4Jw5xt",
-          "lastMessageDate": 1795640215823,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "ezh1iZvfN7cbdbR3Mbj6",
           "lastMessageDate": 1795444365166,
           "type": "TYPE_PHONE"
@@ -80400,11 +80414,6 @@
         {
           "id": "fzaG8my8JKeh6xiUNrOs",
           "lastMessageDate": 1795444108092,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "0sLB4mP9Siw9LUHGNOaq",
-          "lastMessageDate": 1795273727814,
           "type": "TYPE_PHONE"
         },
         {
