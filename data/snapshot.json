@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T19:38:20.227Z",
+  "syncedAt": "2026-12-05T02:18:52.532Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -8,7 +8,7 @@
       "manualSms": 448,
       "autoSms": 226,
       "manualEmail": 94,
-      "autoEmail": 2620,
+      "autoEmail": 2640,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -264,7 +264,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 14
+          "autoEmail": 16
         },
         {
           "date": "2026-04-26",
@@ -280,7 +280,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 24
+          "autoEmail": 26
         },
         {
           "date": "2026-04-28",
@@ -320,7 +320,7 @@
           "manualSms": 0,
           "autoSms": 4,
           "manualEmail": 0,
-          "autoEmail": 12
+          "autoEmail": 14
         },
         {
           "date": "2026-05-04",
@@ -336,7 +336,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 8
+          "autoEmail": 10
         },
         {
           "date": "2026-05-06",
@@ -360,7 +360,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 6
         },
         {
           "date": "2026-05-11",
@@ -392,7 +392,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 6
         },
         {
           "date": "2026-05-16",
@@ -408,7 +408,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 12
+          "autoEmail": 14
         },
         {
           "date": "2026-05-19",
@@ -432,7 +432,7 @@
           "manualSms": 0,
           "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 6
         },
         {
           "date": "2026-05-22",
@@ -464,7 +464,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 6
+          "autoEmail": 8
         },
         {
           "date": "2026-05-27",
@@ -488,7 +488,7 @@
           "manualSms": 8,
           "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 10
+          "autoEmail": 12
         },
         {
           "date": "2026-05-30",
@@ -79676,7 +79676,12 @@
       "conversationsAll": [
         {
           "id": "0sLB4mP9Siw9LUHGNOaq",
-          "lastMessageDate": 1796412732540,
+          "lastMessageDate": 1796431666343,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "rH0h5Bp8szWm4oVqJGM6",
+          "lastMessageDate": 1796427768498,
           "type": "TYPE_PHONE"
         },
         {
@@ -80167,16 +80172,16 @@
         {
           "id": "A5nC3rqRf8XKLbQtzaTk",
           "lastMessageDate": 1793292176123,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "pIAb3KYSDAMlHqYMZaqG",
-          "lastMessageDate": 1793291792661,
           "type": "TYPE_PHONE"
         },
         {
           "id": "0sLB4mP9Siw9LUHGNOaq",
-          "lastMessageDate": 1796412732540,
+          "lastMessageDate": 1796431666343,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "rH0h5Bp8szWm4oVqJGM6",
+          "lastMessageDate": 1796427768498,
           "type": "TYPE_PHONE"
         },
         {
@@ -80667,11 +80672,6 @@
         {
           "id": "A5nC3rqRf8XKLbQtzaTk",
           "lastMessageDate": 1793292176123,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "pIAb3KYSDAMlHqYMZaqG",
-          "lastMessageDate": 1793291792661,
           "type": "TYPE_PHONE"
         }
       ]
