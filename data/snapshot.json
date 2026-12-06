@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T19:59:24.249Z",
+  "syncedAt": "2026-12-06T01:37:03.125Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -80685,12 +80685,12 @@
       ]
     },
     "Z6C8jEN8ccsSWv70qBr1": {
-      "calls": 8,
+      "calls": 7,
       "talkTimeMinutes": 10,
       "manualSms": 23,
-      "autoSms": 81,
+      "autoSms": 77,
       "manualEmail": 12,
-      "autoEmail": 320,
+      "autoEmail": 312,
       "byDay": [
         {
           "date": "2026-04-24",
@@ -80926,11 +80926,11 @@
         },
         {
           "date": "2026-08-12",
-          "calls": 2,
+          "calls": 1,
           "manualSms": 3,
-          "autoSms": 2,
+          "autoSms": 1,
           "manualEmail": 0,
-          "autoEmail": 2
+          "autoEmail": 1
         },
         {
           "date": "2026-08-13",
@@ -80945,14 +80945,6 @@
           "calls": 0,
           "manualSms": 0,
           "autoSms": 0,
-          "manualEmail": 0,
-          "autoEmail": 1
-        },
-        {
-          "date": "2026-08-16",
-          "calls": 0,
-          "manualSms": 0,
-          "autoSms": 1,
           "manualEmail": 0,
           "autoEmail": 1
         },
@@ -80978,21 +80970,13 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 2
+          "autoEmail": 1
         },
         {
           "date": "2026-08-21",
           "calls": 0,
           "manualSms": 0,
           "autoSms": 0,
-          "manualEmail": 0,
-          "autoEmail": 1
-        },
-        {
-          "date": "2026-08-23",
-          "calls": 0,
-          "manualSms": 0,
-          "autoSms": 1,
           "manualEmail": 0,
           "autoEmail": 1
         },
@@ -81010,18 +80994,10 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 2
-        },
-        {
-          "date": "2026-08-28",
-          "calls": 0,
-          "manualSms": 0,
-          "autoSms": 0,
-          "manualEmail": 0,
           "autoEmail": 1
         },
         {
-          "date": "2026-08-30",
+          "date": "2026-08-28",
           "calls": 0,
           "manualSms": 0,
           "autoSms": 0,
@@ -81050,21 +81026,13 @@
           "manualSms": 2,
           "autoSms": 0,
           "manualEmail": 1,
-          "autoEmail": 2
+          "autoEmail": 1
         },
         {
           "date": "2026-09-04",
           "calls": 0,
           "manualSms": 0,
           "autoSms": 0,
-          "manualEmail": 0,
-          "autoEmail": 1
-        },
-        {
-          "date": "2026-09-06",
-          "calls": 0,
-          "manualSms": 0,
-          "autoSms": 1,
           "manualEmail": 0,
           "autoEmail": 1
         },
@@ -90443,11 +90411,6 @@
         {
           "id": "Uy8Y0tEhAUCGhMxpeBQf",
           "lastMessageDate": 1788790679608,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "joel5AcrkpNNXyYokuWk",
-          "lastMessageDate": 1788735822123,
           "type": "TYPE_PHONE"
         }
       ]
