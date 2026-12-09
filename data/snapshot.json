@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T22:15:24.686Z",
+  "syncedAt": "2026-12-09T07:31:19.450Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -79694,19 +79694,21 @@
           "deleted": false
         },
         {
-          "appointmentStatus": "confirmed",
-          "appoinmentStatus": "confirmed",
-          "statusId": "noajVfGIH8TGrjfQ6B3m",
-          "state": "active",
+          "appointmentStatus": "cancelled",
+          "appoinmentStatus": "cancelled",
+          "statusId": "6VsKZtt6oig3uQIvXet4",
+          "state": "cancelled",
           "assignedUserId": "C7PplofCN88pv8MTTiZT",
-          "address": "https://zoom.us/j/98827914664",
+          "address": "",
           "calendarId": "8kLbo3OukoeNXebq8B4b",
           "contactId": "yHXEgLHFoyWSC65K5Atv",
           "dateAdded": "2026-12-07T20:58:57.000Z",
-          "dateUpdated": "2026-12-07T20:58:57.000Z",
+          "dateUpdated": "2026-12-09T03:31:22.000Z",
           "endTime": "2026-12-10T15:00:00-05:00",
           "id": "CpKV0q4c1Sfee1CyVoYq",
           "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
+          "notes": "",
+          "description": "",
           "startTime": "2026-12-10T14:00:00-05:00",
           "title": "GGTC Onboarding Call - Angel Santos",
           "assignedResources": [],
@@ -79722,7 +79724,8 @@
               "lastName": "Santos",
               "email": "angel@growmybrand.org",
               "phone": "+18327809478"
-            }
+            },
+            "cancellationReason": "Refunding membership"
           },
           "deleted": false
         },
@@ -79767,39 +79770,6 @@
           "assignedUserId": "C7PplofCN88pv8MTTiZT",
           "address": "https://zoom.us/j/98827914664",
           "calendarId": "8kLbo3OukoeNXebq8B4b",
-          "contactId": "vujw8rHtpvusDw1oWrN0",
-          "dateAdded": "2026-12-03T21:05:03.000Z",
-          "dateUpdated": "2026-12-03T21:05:03.000Z",
-          "endTime": "2026-12-10T16:00:00-05:00",
-          "id": "nOeUBQfWng7h98uknOzw",
-          "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
-          "startTime": "2026-12-10T15:00:00-05:00",
-          "title": "GGTC Onboarding Call - Stacy Brooks",
-          "assignedResources": [],
-          "isRecurring": false,
-          "createdBy": {
-            "source": "booking_widget",
-            "userId": null
-          },
-          "appointmentMeta": {
-            "slotType": "default",
-            "defaultFormDetails": {
-              "firstName": "Stacy",
-              "lastName": "Brooks",
-              "email": "stacy@upstatetransactions.com",
-              "phone": "+18646705624"
-            }
-          },
-          "deleted": false
-        },
-        {
-          "appointmentStatus": "confirmed",
-          "appoinmentStatus": "confirmed",
-          "statusId": "noajVfGIH8TGrjfQ6B3m",
-          "state": "active",
-          "assignedUserId": "C7PplofCN88pv8MTTiZT",
-          "address": "https://zoom.us/j/98827914664",
-          "calendarId": "8kLbo3OukoeNXebq8B4b",
           "contactId": "pENJO6Ema8R58REUTUaW",
           "dateAdded": "2026-12-01T01:51:20.000Z",
           "dateUpdated": "2026-12-03T19:46:57.000Z",
@@ -79825,6 +79795,40 @@
           },
           "deleted": false,
           "rescheduledAt": "2026-12-03T19:46:56.000Z"
+        },
+        {
+          "appointmentStatus": "confirmed",
+          "appoinmentStatus": "confirmed",
+          "statusId": "noajVfGIH8TGrjfQ6B3m",
+          "state": "active",
+          "assignedUserId": "C7PplofCN88pv8MTTiZT",
+          "address": "https://zoom.us/j/98827914664",
+          "calendarId": "8kLbo3OukoeNXebq8B4b",
+          "contactId": "vujw8rHtpvusDw1oWrN0",
+          "dateAdded": "2026-12-03T21:05:03.000Z",
+          "dateUpdated": "2026-12-09T01:01:35.000Z",
+          "endTime": "2026-12-17T16:00:00-05:00",
+          "id": "nOeUBQfWng7h98uknOzw",
+          "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
+          "startTime": "2026-12-17T15:00:00-05:00",
+          "title": "GGTC Onboarding Call - Stacy Brooks",
+          "assignedResources": [],
+          "isRecurring": false,
+          "createdBy": {
+            "source": "booking_widget",
+            "userId": null
+          },
+          "appointmentMeta": {
+            "slotType": "default",
+            "defaultFormDetails": {
+              "firstName": "Stacy",
+              "lastName": "Brooks",
+              "email": "stacy@upstatetransactions.com",
+              "phone": "+18646705624"
+            }
+          },
+          "deleted": false,
+          "rescheduledAt": "2026-12-09T01:01:35.000Z"
         },
         {
           "appointmentStatus": "cancelled",
