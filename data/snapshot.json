@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-17T17:07:30.815Z",
+  "syncedAt": "2026-12-17T21:52:36.357Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
       "calls": 194,
       "talkTimeMinutes": 200,
       "manualSms": 412,
-      "autoSms": 280,
+      "autoSms": 282,
       "manualEmail": 92,
-      "autoEmail": 2712,
+      "autoEmail": 2716,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -816,7 +816,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 16
+          "autoEmail": 14
         },
         {
           "date": "2026-08-13",
@@ -1598,9 +1598,9 @@
           "date": "2026-12-17",
           "calls": 0,
           "manualSms": 0,
-          "autoSms": 0,
+          "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 2
+          "autoEmail": 8
         }
       ],
       "opportunities": [
@@ -1609,40 +1609,50 @@
           "name": "Ryan Banks",
           "monetaryValue": 0,
           "pipelineId": "4ODbBsC9MIjSBtnIOETl",
-          "pipelineStageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
-          "pipelineStageUId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+          "pipelineStageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
+          "pipelineStageUId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
           "assignedTo": "C7PplofCN88pv8MTTiZT",
           "status": "open",
           "source": null,
           "lastStatusChangeAt": "2026-12-17T15:22:54.072Z",
-          "lastStageChangeAt": "2026-12-17T15:22:54.072Z",
+          "lastStageChangeAt": "2026-12-17T17:23:16.781Z",
           "createdAt": "2026-12-17T15:22:54.072Z",
-          "updatedAt": "2026-12-17T15:22:54.072Z",
+          "updatedAt": "2026-12-17T17:23:16.787Z",
           "forecastProbability": null,
-          "effectiveProbability": 31.25,
+          "effectiveProbability": 43.75,
           "contactId": "Q5e5MjE9lFyMDNmdHDoj",
           "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
           "customFields": [],
           "lostReasonId": null,
           "followers": [],
           "stageTime": {
-            "eventCount": 0,
-            "totalTimeSpentMs": 0,
             "stages": [
               {
-                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
-                "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+                "totalTimeSpentMs": 7222709,
                 "lastEventStartTime": 1797520974072,
-                "currentVirtualStart": 1797520974072
+                "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+                "eventCount": 1,
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "lastEventId": "WyCqvEgNyVctFSfXuXit:69d52413-33a0-41bf-a5e4-9193e06381bb:1797528196781",
+                "lastEventTimeSpentMs": 7222709,
+                "lastEventEndTime": 1797528196781
+              },
+              {
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "currentVirtualStart": 1797528196781,
+                "lastEventStartTime": 1797528196781,
+                "stageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46"
               }
             ],
             "currentStage": {
               "pipelineId": "4ODbBsC9MIjSBtnIOETl",
-              "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
-              "enteredAt": 1797520974072,
               "closedMs": 0,
-              "virtualStart": 1797520974072
-            }
+              "stageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
+              "enteredAt": 1797528196781,
+              "virtualStart": 1797528196781
+            },
+            "totalTimeSpentMs": 7222709,
+            "eventCount": 1
           },
           "relations": [
             {
@@ -1684,15 +1694,15 @@
           "attributions": [
             {
               "utmSessionSource": "Social media",
+              "isFirst": true,
               "medium": "instagram",
-              "mediumId": "1177590348248157",
-              "isFirst": true
+              "mediumId": "1177590348248157"
             },
             {
               "utmSessionSource": "Social media",
+              "isLast": true,
               "medium": "instagram",
-              "mediumId": "1177590348248157",
-              "isLast": true
+              "mediumId": "1177590348248157"
             }
           ]
         },
@@ -80003,19 +80013,21 @@
           "rescheduledAt": "2026-12-03T19:46:56.000Z"
         },
         {
-          "appointmentStatus": "confirmed",
-          "appoinmentStatus": "confirmed",
-          "statusId": "noajVfGIH8TGrjfQ6B3m",
-          "state": "active",
+          "appointmentStatus": "cancelled",
+          "appoinmentStatus": "cancelled",
+          "statusId": "6VsKZtt6oig3uQIvXet4",
+          "state": "cancelled",
           "assignedUserId": "C7PplofCN88pv8MTTiZT",
-          "address": "https://zoom.us/j/98827914664",
+          "address": "",
           "calendarId": "8kLbo3OukoeNXebq8B4b",
           "contactId": "vujw8rHtpvusDw1oWrN0",
           "dateAdded": "2026-12-03T21:05:03.000Z",
-          "dateUpdated": "2026-12-09T01:01:35.000Z",
+          "dateUpdated": "2026-12-17T19:16:44.000Z",
           "endTime": "2026-12-17T16:00:00-05:00",
           "id": "nOeUBQfWng7h98uknOzw",
           "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
+          "notes": "",
+          "description": "",
           "startTime": "2026-12-17T15:00:00-05:00",
           "title": "GGTC Onboarding Call - Stacy Brooks",
           "assignedResources": [],
@@ -80025,6 +80037,7 @@
             "userId": null
           },
           "appointmentMeta": {
+            "cancellationReason": "Can't make it",
             "defaultFormDetails": {
               "email": "stacy@upstatetransactions.com",
               "firstName": "Stacy",
@@ -80076,6 +80089,26 @@
       ],
       "conversationsAll": [
         {
+          "id": "qDKbcRwB2fZTY7P9hQNo",
+          "lastMessageDate": 1797541393514,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "igFsirsUqRFuYQSTVAJX",
+          "lastMessageDate": 1797541388749,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "xJBmuq6cAoiW3j2IZgld",
+          "lastMessageDate": 1797538403486,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "7bf3j1fhsIhzVslBCR95",
+          "lastMessageDate": 1797528202491,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "EwzcGzcsg4OXyJwzKKCq",
           "lastMessageDate": 1797524189427,
           "type": "TYPE_PHONE"
@@ -80091,11 +80124,6 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "7bf3j1fhsIhzVslBCR95",
-          "lastMessageDate": 1797519100889,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "0VVO49j1lGIWNGUN3oLd",
           "lastMessageDate": 1797479746087,
           "type": "TYPE_PHONE"
@@ -80108,11 +80136,6 @@
         {
           "id": "WySZiMBMkSohTURQq930",
           "lastMessageDate": 1797459385725,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "qDKbcRwB2fZTY7P9hQNo",
-          "lastMessageDate": 1797454442538,
           "type": "TYPE_PHONE"
         },
         {
@@ -80133,11 +80156,6 @@
         {
           "id": "52NhSVeJes9c0XygMGMp",
           "lastMessageDate": 1797369702492,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "xJBmuq6cAoiW3j2IZgld",
-          "lastMessageDate": 1797368166705,
           "type": "TYPE_PHONE"
         },
         {
@@ -80163,11 +80181,6 @@
         {
           "id": "Fd14M9V7nvRpu1QecHAq",
           "lastMessageDate": 1797354142720,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "igFsirsUqRFuYQSTVAJX",
-          "lastMessageDate": 1797354135726,
           "type": "TYPE_PHONE"
         },
         {
@@ -80576,6 +80589,26 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "qDKbcRwB2fZTY7P9hQNo",
+          "lastMessageDate": 1797541393514,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "igFsirsUqRFuYQSTVAJX",
+          "lastMessageDate": 1797541388749,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "xJBmuq6cAoiW3j2IZgld",
+          "lastMessageDate": 1797538403486,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "7bf3j1fhsIhzVslBCR95",
+          "lastMessageDate": 1797528202491,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "EwzcGzcsg4OXyJwzKKCq",
           "lastMessageDate": 1797524189427,
           "type": "TYPE_PHONE"
@@ -80591,11 +80624,6 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "7bf3j1fhsIhzVslBCR95",
-          "lastMessageDate": 1797519100889,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "0VVO49j1lGIWNGUN3oLd",
           "lastMessageDate": 1797479746087,
           "type": "TYPE_PHONE"
@@ -80608,11 +80636,6 @@
         {
           "id": "WySZiMBMkSohTURQq930",
           "lastMessageDate": 1797459385725,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "qDKbcRwB2fZTY7P9hQNo",
-          "lastMessageDate": 1797454442538,
           "type": "TYPE_PHONE"
         },
         {
@@ -80633,11 +80656,6 @@
         {
           "id": "52NhSVeJes9c0XygMGMp",
           "lastMessageDate": 1797369702492,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "xJBmuq6cAoiW3j2IZgld",
-          "lastMessageDate": 1797368166705,
           "type": "TYPE_PHONE"
         },
         {
@@ -80663,11 +80681,6 @@
         {
           "id": "Fd14M9V7nvRpu1QecHAq",
           "lastMessageDate": 1797354142720,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "igFsirsUqRFuYQSTVAJX",
-          "lastMessageDate": 1797354135726,
           "type": "TYPE_PHONE"
         },
         {
@@ -81083,7 +81096,7 @@
       "manualSms": 21,
       "autoSms": 77,
       "manualEmail": 12,
-      "autoEmail": 310,
+      "autoEmail": 311,
       "byDay": [
         {
           "date": "2026-04-24",
@@ -81631,6 +81644,14 @@
         },
         {
           "date": "2026-12-10",
+          "calls": 0,
+          "manualSms": 0,
+          "autoSms": 0,
+          "manualEmail": 0,
+          "autoEmail": 1
+        },
+        {
+          "date": "2026-12-17",
           "calls": 0,
           "manualSms": 0,
           "autoSms": 0,
@@ -90559,6 +90580,11 @@
       ],
       "conversationsAll": [
         {
+          "id": "sLmWnRXhvhXvU0LlmY20",
+          "lastMessageDate": 1797541391918,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "ptaMvVokq0wxjlFCpwfE",
           "lastMessageDate": 1797521903734,
           "type": "TYPE_PHONE"
@@ -90576,11 +90602,6 @@
         {
           "id": "SKrS5R4VQtp86Jlp9KnF",
           "lastMessageDate": 1797354147487,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "sLmWnRXhvhXvU0LlmY20",
-          "lastMessageDate": 1797354145011,
           "type": "TYPE_PHONE"
         },
         {
