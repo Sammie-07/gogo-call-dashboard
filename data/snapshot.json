@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-18T01:16:37.104Z",
+  "syncedAt": "2026-12-18T07:51:35.708Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
-      "calls": 194,
-      "talkTimeMinutes": 200,
-      "manualSms": 412,
+      "calls": 192,
+      "talkTimeMinutes": 198,
+      "manualSms": 402,
       "autoSms": 282,
       "manualEmail": 92,
-      "autoEmail": 2716,
+      "autoEmail": 2714,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -54,14 +54,6 @@
           "date": "2025-12-02",
           "calls": 4,
           "manualSms": 4,
-          "autoSms": 0,
-          "manualEmail": 0,
-          "autoEmail": 0
-        },
-        {
-          "date": "2025-12-11",
-          "calls": 0,
-          "manualSms": 2,
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 0
@@ -220,7 +212,7 @@
         },
         {
           "date": "2026-04-16",
-          "calls": 0,
+          "calls": 2,
           "manualSms": 2,
           "autoSms": 2,
           "manualEmail": 0,
@@ -312,7 +304,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 2
+          "autoEmail": 4
         },
         {
           "date": "2026-05-01",
@@ -491,6 +483,14 @@
           "autoEmail": 4
         },
         {
+          "date": "2026-05-31",
+          "calls": 0,
+          "manualSms": 0,
+          "autoSms": 0,
+          "manualEmail": 0,
+          "autoEmail": 2
+        },
+        {
           "date": "2026-06-01",
           "calls": 0,
           "manualSms": 6,
@@ -585,6 +585,14 @@
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 4
+        },
+        {
+          "date": "2026-06-30",
+          "calls": 0,
+          "manualSms": 0,
+          "autoSms": 0,
+          "manualEmail": 0,
+          "autoEmail": 2
         },
         {
           "date": "2026-07-01",
@@ -893,7 +901,7 @@
         {
           "date": "2026-08-26",
           "calls": 2,
-          "manualSms": 8,
+          "manualSms": 6,
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 14
@@ -904,7 +912,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 18
+          "autoEmail": 16
         },
         {
           "date": "2026-08-28",
@@ -936,7 +944,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-09-04",
@@ -956,8 +964,8 @@
         },
         {
           "date": "2026-09-08",
-          "calls": 6,
-          "manualSms": 8,
+          "calls": 4,
+          "manualSms": 6,
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 18
@@ -972,11 +980,11 @@
         },
         {
           "date": "2026-09-10",
-          "calls": 8,
-          "manualSms": 8,
+          "calls": 6,
+          "manualSms": 6,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 24
+          "autoEmail": 22
         },
         {
           "date": "2026-09-11",
@@ -1016,7 +1024,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 6
+          "autoEmail": 4
         },
         {
           "date": "2026-09-18",
@@ -1269,7 +1277,7 @@
         {
           "date": "2026-10-29",
           "calls": 2,
-          "manualSms": 18,
+          "manualSms": 16,
           "autoSms": 2,
           "manualEmail": 2,
           "autoEmail": 64
@@ -80089,6 +80097,11 @@
       ],
       "conversationsAll": [
         {
+          "id": "0oz2FGQpRrZpBN798fMA",
+          "lastMessageDate": 1797571727368,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "qDKbcRwB2fZTY7P9hQNo",
           "lastMessageDate": 1797541393514,
           "type": "TYPE_PHONE"
@@ -80584,8 +80597,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "NZm0DCAoqXpskIGbKPDW",
-          "lastMessageDate": 1793293396331,
+          "id": "0oz2FGQpRrZpBN798fMA",
+          "lastMessageDate": 1797571727368,
           "type": "TYPE_PHONE"
         },
         {
@@ -81081,11 +81094,6 @@
         {
           "id": "aLzK5MYyjaQrzjNkzCCm",
           "lastMessageDate": 1793294298662,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "NZm0DCAoqXpskIGbKPDW",
-          "lastMessageDate": 1793293396331,
           "type": "TYPE_PHONE"
         }
       ]
