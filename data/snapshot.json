@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-18T14:46:07.675Z",
+  "syncedAt": "2026-12-18T19:33:17.914Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
       "calls": 192,
-      "talkTimeMinutes": 198,
-      "manualSms": 402,
-      "autoSms": 282,
+      "talkTimeMinutes": 194,
+      "manualSms": 394,
+      "autoSms": 284,
       "manualEmail": 92,
-      "autoEmail": 2716,
+      "autoEmail": 2708,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -448,7 +448,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-05-27",
@@ -901,7 +901,7 @@
         {
           "date": "2026-08-26",
           "calls": 2,
-          "manualSms": 6,
+          "manualSms": 4,
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 14
@@ -928,7 +928,7 @@
           "manualSms": 0,
           "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 18
+          "autoEmail": 16
         },
         {
           "date": "2026-09-02",
@@ -960,12 +960,12 @@
           "manualSms": 6,
           "autoSms": 0,
           "manualEmail": 4,
-          "autoEmail": 20
+          "autoEmail": 18
         },
         {
           "date": "2026-09-08",
-          "calls": 4,
-          "manualSms": 6,
+          "calls": 2,
+          "manualSms": 4,
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 18
@@ -980,8 +980,8 @@
         },
         {
           "date": "2026-09-10",
-          "calls": 6,
-          "manualSms": 6,
+          "calls": 4,
+          "manualSms": 4,
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 22
@@ -1000,7 +1000,7 @@
           "manualSms": 0,
           "autoSms": 2,
           "manualEmail": 2,
-          "autoEmail": 36
+          "autoEmail": 34
         },
         {
           "date": "2026-09-15",
@@ -1048,7 +1048,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 4,
-          "autoEmail": 36
+          "autoEmail": 34
         },
         {
           "date": "2026-09-22",
@@ -1248,7 +1248,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 6
+          "autoEmail": 2
         },
         {
           "date": "2026-10-26",
@@ -1277,7 +1277,7 @@
         {
           "date": "2026-10-29",
           "calls": 2,
-          "manualSms": 16,
+          "manualSms": 14,
           "autoSms": 2,
           "manualEmail": 2,
           "autoEmail": 64
@@ -1612,14 +1612,135 @@
         },
         {
           "date": "2026-12-18",
-          "calls": 0,
+          "calls": 4,
           "manualSms": 0,
-          "autoSms": 0,
+          "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 2
+          "autoEmail": 8
         }
       ],
       "opportunities": [
+        {
+          "id": "pya9XqtperYoLLnEWYdw",
+          "name": "Nikki Sanz",
+          "monetaryValue": 0,
+          "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+          "pipelineStageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
+          "pipelineStageUId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
+          "assignedTo": "C7PplofCN88pv8MTTiZT",
+          "status": "open",
+          "source": "email",
+          "lastStatusChangeAt": "2026-12-18T17:49:54.556Z",
+          "lastStageChangeAt": "2026-12-18T17:55:55.010Z",
+          "createdAt": "2026-12-18T17:49:54.556Z",
+          "updatedAt": "2026-12-18T17:55:55.014Z",
+          "forecastProbability": null,
+          "effectiveProbability": 43.75,
+          "contactId": "cl8vc7h8v6BxW4OIaQDM",
+          "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
+          "customFields": [],
+          "lostReasonId": null,
+          "followers": [],
+          "stageTime": {
+            "stages": [
+              {
+                "totalTimeSpentMs": 295861,
+                "lastEventStartTime": 1797616259149,
+                "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+                "eventCount": 1,
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "lastEventId": "pya9XqtperYoLLnEWYdw:69d52413-33a0-41bf-a5e4-9193e06381bb:1797616555010",
+                "lastEventTimeSpentMs": 295861,
+                "lastEventEndTime": 1797616555010
+              },
+              {
+                "totalTimeSpentMs": 64593,
+                "lastEventStartTime": 1797616194556,
+                "stageId": "8ef8136e-ab9d-4198-b587-cfcf409d69b1",
+                "eventCount": 1,
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "lastEventId": "pya9XqtperYoLLnEWYdw:8ef8136e-ab9d-4198-b587-cfcf409d69b1:1797616259149",
+                "lastEventTimeSpentMs": 64593,
+                "lastEventEndTime": 1797616259149
+              },
+              {
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "currentVirtualStart": 1797616555010,
+                "lastEventStartTime": 1797616555010,
+                "stageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46"
+              }
+            ],
+            "currentStage": {
+              "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+              "closedMs": 0,
+              "stageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
+              "enteredAt": 1797616555010,
+              "virtualStart": 1797616555010
+            },
+            "totalTimeSpentMs": 360454,
+            "eventCount": 2
+          },
+          "relations": [
+            {
+              "associationId": "OPPORTUNITIES_CONTACTS_ASSOCIATION",
+              "relationId": "pya9XqtperYoLLnEWYdw",
+              "primary": true,
+              "objectKey": "contact",
+              "recordId": "cl8vc7h8v6BxW4OIaQDM",
+              "fullName": "Nikki Sanz",
+              "contactName": "Nikki Sanz",
+              "companyName": null,
+              "email": "nikkisanzrealestatetc@gmail.com",
+              "phone": "+17865397378",
+              "tags": [
+                "blocker quiz",
+                "new lead",
+                "assigned to natalia",
+                "lead called"
+              ],
+              "attributed": true
+            }
+          ],
+          "contact": {
+            "id": "cl8vc7h8v6BxW4OIaQDM",
+            "name": "Nikki Sanz",
+            "companyName": null,
+            "email": "nikkisanzrealestatetc@gmail.com",
+            "phone": "+17865397378",
+            "tags": [
+              "blocker quiz",
+              "new lead",
+              "assigned to natalia",
+              "lead called"
+            ],
+            "score": []
+          },
+          "sort": [
+            1797616194556,
+            "pya9XqtperYoLLnEWYdw"
+          ],
+          "attributions": [
+            {
+              "utmSessionSource": "CRM UI",
+              "isFirst": true,
+              "medium": "csv_import"
+            },
+            {
+              "pageUrl": "https://gogetemcommunity.com/growth-blocker.html?utm_source=email&mcp_token=eyJwaWQiOjMyODA5MDcsInNpZCI6MTQ0NDMwNzQ0NCwiYXgiOiI1NGQ4YTQzYzViNTc5YjYxZGQ2YzcxMGZiOTY2NzM2NSIsInRzIjoxNzg4ODExNTA5LCJleHAiOjE3OTEyMzA3MDl9.3qtzKvqMdnpFW-6C3oBo5n3_2N-uinr1W9MEVWJEQ1I&fbclid=PAVERFWAUL-E1wZG9mAmZkaWQWUN-hoMLu1RKTMK5qusmauZRj3FgGjWV4dG4DYWVtAjEwAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp7qf5zCzLd3RqryvCPOxr9RwSTxi5ROWbCgY4eiZmsNK0UmSLgbghTbnLwFU_aem_E0ndHjmjK37bUVCfyEARBg&utm_medium=email marketing&utm_campaign=Saturday Template (07-11-2026)",
+              "utmSessionSource": "Social media",
+              "isLast": true,
+              "utmFbclid": "PAVERFWAUL-E1wZG9mAmZkaWQWUN-hoMLu1RKTMK5qusmauZRj3FgGjWV4dG4DYWVtAjEwAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp7qf5zCzLd3RqryvCPOxr9RwSTxi5ROWbCgY4eiZmsNK0UmSLgbghTbnLwFU_aem_E0ndHjmjK37bUVCfyEARBg",
+              "utmCampaign": "Saturday Template (07-11-2026)",
+              "utmMedium": "email marketing",
+              "ip": "2600:383:1044:5c4c:6123:a35b:bf52:c968",
+              "medium": "form",
+              "mediumId": "muiUniGFhCNqBm9Ak62g",
+              "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/159.0.8154.57 Mobile/15E148 Safari/604.1",
+              "url": "https://gogetemcommunity.com/growth-blocker.html",
+              "utmSource": "email"
+            }
+          ]
+        },
         {
           "id": "WyCqvEgNyVctFSfXuXit",
           "name": "Ryan Banks",
@@ -80105,6 +80226,26 @@
       ],
       "conversationsAll": [
         {
+          "id": "KHRW5tErGPbvBL8tDZwv",
+          "lastMessageDate": 1797622310960,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "UCZItkPH7Qr41HUm7V9I",
+          "lastMessageDate": 1797620654243,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "l3fEMcHSvTEObhXAvBwL",
+          "lastMessageDate": 1797616574147,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "MVln42pokSmVr0TBNj24",
+          "lastMessageDate": 1797607695418,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "zGlAXBRwjA3rdFHw9YkH",
           "lastMessageDate": 1797603850228,
           "type": "TYPE_PHONE"
@@ -80142,11 +80283,6 @@
         {
           "id": "HS9GFcdqfEyV4myBBEcW",
           "lastMessageDate": 1797522152746,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "KHRW5tErGPbvBL8tDZwv",
-          "lastMessageDate": 1797520294801,
           "type": "TYPE_PHONE"
         },
         {
@@ -80217,16 +80353,6 @@
         {
           "id": "6UZ9c8jkpRLzP3lRbusZ",
           "lastMessageDate": 1797354118360,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "MVln42pokSmVr0TBNj24",
-          "lastMessageDate": 1797354115526,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "UCZItkPH7Qr41HUm7V9I",
-          "lastMessageDate": 1797276953803,
           "type": "TYPE_PHONE"
         },
         {
@@ -80600,8 +80726,23 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "aLzK5MYyjaQrzjNkzCCm",
-          "lastMessageDate": 1793294298662,
+          "id": "KHRW5tErGPbvBL8tDZwv",
+          "lastMessageDate": 1797622310960,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "UCZItkPH7Qr41HUm7V9I",
+          "lastMessageDate": 1797620654243,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "l3fEMcHSvTEObhXAvBwL",
+          "lastMessageDate": 1797616574147,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "MVln42pokSmVr0TBNj24",
+          "lastMessageDate": 1797607695418,
           "type": "TYPE_PHONE"
         },
         {
@@ -80642,11 +80783,6 @@
         {
           "id": "HS9GFcdqfEyV4myBBEcW",
           "lastMessageDate": 1797522152746,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "KHRW5tErGPbvBL8tDZwv",
-          "lastMessageDate": 1797520294801,
           "type": "TYPE_PHONE"
         },
         {
@@ -80717,16 +80853,6 @@
         {
           "id": "6UZ9c8jkpRLzP3lRbusZ",
           "lastMessageDate": 1797354118360,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "MVln42pokSmVr0TBNj24",
-          "lastMessageDate": 1797354115526,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "UCZItkPH7Qr41HUm7V9I",
-          "lastMessageDate": 1797276953803,
           "type": "TYPE_PHONE"
         },
         {
@@ -81097,11 +81223,6 @@
         {
           "id": "EzrhOzHYPQTSZD9xxFI3",
           "lastMessageDate": 1793813320967,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "aLzK5MYyjaQrzjNkzCCm",
-          "lastMessageDate": 1793294298662,
           "type": "TYPE_PHONE"
         }
       ]
