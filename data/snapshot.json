@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T07:51:35.708Z",
+  "syncedAt": "2026-12-18T14:46:07.675Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -8,7 +8,7 @@
       "manualSms": 402,
       "autoSms": 282,
       "manualEmail": 92,
-      "autoEmail": 2714,
+      "autoEmail": 2716,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -1609,6 +1609,14 @@
           "autoSms": 2,
           "manualEmail": 0,
           "autoEmail": 8
+        },
+        {
+          "date": "2026-12-18",
+          "calls": 0,
+          "manualSms": 0,
+          "autoSms": 0,
+          "manualEmail": 0,
+          "autoEmail": 2
         }
       ],
       "opportunities": [
@@ -80097,6 +80105,11 @@
       ],
       "conversationsAll": [
         {
+          "id": "zGlAXBRwjA3rdFHw9YkH",
+          "lastMessageDate": 1797603850228,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "0oz2FGQpRrZpBN798fMA",
           "lastMessageDate": 1797571727368,
           "type": "TYPE_PHONE"
@@ -80224,11 +80237,6 @@
         {
           "id": "acPMrF2UsdbzJFWDe7K2",
           "lastMessageDate": 1797258803470,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "zGlAXBRwjA3rdFHw9YkH",
-          "lastMessageDate": 1797258248392,
           "type": "TYPE_PHONE"
         },
         {
@@ -80597,6 +80605,11 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "zGlAXBRwjA3rdFHw9YkH",
+          "lastMessageDate": 1797603850228,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "0oz2FGQpRrZpBN798fMA",
           "lastMessageDate": 1797571727368,
           "type": "TYPE_PHONE"
@@ -80724,11 +80737,6 @@
         {
           "id": "acPMrF2UsdbzJFWDe7K2",
           "lastMessageDate": 1797258803470,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "zGlAXBRwjA3rdFHw9YkH",
-          "lastMessageDate": 1797258248392,
           "type": "TYPE_PHONE"
         },
         {
