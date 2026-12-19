@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T10:31:13.927Z",
+  "syncedAt": "2026-12-19T15:43:57.938Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -80040,6 +80040,39 @@
           },
           "deleted": false,
           "rescheduledAt": "2026-12-09T01:01:35.000Z"
+        },
+        {
+          "appointmentStatus": "confirmed",
+          "appoinmentStatus": "confirmed",
+          "statusId": "noajVfGIH8TGrjfQ6B3m",
+          "state": "active",
+          "assignedUserId": "C7PplofCN88pv8MTTiZT",
+          "address": "https://zoom.us/j/98827914664",
+          "calendarId": "8kLbo3OukoeNXebq8B4b",
+          "contactId": "qjCfnerAqJ2MkJEtHvYc",
+          "dateAdded": "2026-12-19T10:36:19.000Z",
+          "dateUpdated": "2026-12-19T10:36:19.000Z",
+          "endTime": "2027-01-07T16:00:00-05:00",
+          "id": "mHQPNJRZbGkT8bspLUuk",
+          "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
+          "startTime": "2027-01-07T15:00:00-05:00",
+          "title": "GGTC Onboarding Call - Rocio Lopez",
+          "assignedResources": [],
+          "isRecurring": false,
+          "createdBy": {
+            "source": "booking_widget",
+            "userId": null
+          },
+          "appointmentMeta": {
+            "defaultFormDetails": {
+              "email": "rociop@me.com",
+              "firstName": "Rocio",
+              "lastName": "Lopez",
+              "phone": "+13058508050"
+            },
+            "slotType": "default"
+          },
+          "deleted": false
         },
         {
           "appointmentStatus": "cancelled",
