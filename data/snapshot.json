@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-21T12:41:47.243Z",
+  "syncedAt": "2026-12-21T21:30:35.802Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
-      "calls": 192,
+      "calls": 190,
       "talkTimeMinutes": 194,
-      "manualSms": 394,
-      "autoSms": 284,
-      "manualEmail": 92,
-      "autoEmail": 2706,
+      "manualSms": 396,
+      "autoSms": 290,
+      "manualEmail": 96,
+      "autoEmail": 2728,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -472,7 +472,7 @@
           "manualSms": 8,
           "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 12
+          "autoEmail": 10
         },
         {
           "date": "2026-05-30",
@@ -560,7 +560,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-06-23",
@@ -584,7 +584,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-06-30",
@@ -608,7 +608,7 @@
           "manualSms": 2,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 6
+          "autoEmail": 4
         },
         {
           "date": "2026-07-06",
@@ -620,7 +620,7 @@
         },
         {
           "date": "2026-07-07",
-          "calls": 2,
+          "calls": 0,
           "manualSms": 0,
           "autoSms": 2,
           "manualEmail": 0,
@@ -752,7 +752,7 @@
           "manualSms": 6,
           "autoSms": 6,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-07-30",
@@ -832,7 +832,7 @@
           "manualSms": 0,
           "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 6
+          "autoEmail": 4
         },
         {
           "date": "2026-08-14",
@@ -949,7 +949,7 @@
         {
           "date": "2026-09-04",
           "calls": 0,
-          "manualSms": 10,
+          "manualSms": 8,
           "autoSms": 0,
           "manualEmail": 2,
           "autoEmail": 20
@@ -1272,7 +1272,7 @@
           "manualSms": 14,
           "autoSms": 2,
           "manualEmail": 2,
-          "autoEmail": 64
+          "autoEmail": 62
         },
         {
           "date": "2026-10-30",
@@ -1288,7 +1288,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 38
+          "autoEmail": 36
         },
         {
           "date": "2026-11-03",
@@ -1609,6 +1609,14 @@
           "autoSms": 2,
           "manualEmail": 0,
           "autoEmail": 10
+        },
+        {
+          "date": "2026-12-21",
+          "calls": 0,
+          "manualSms": 4,
+          "autoSms": 6,
+          "manualEmail": 4,
+          "autoEmail": 38
         }
       ],
       "opportunities": [
@@ -2697,11 +2705,11 @@
               "primary": true,
               "objectKey": "contact",
               "recordId": "QGBK4PP0ZoMgtNUImwYm",
-              "fullName": "Samuel Akinwande",
-              "contactName": "Samuel Akinwande",
+              "fullName": "Taylor Collins",
+              "contactName": "Taylor Collins",
               "companyName": null,
               "email": "tech@gogosrealestate.com",
-              "phone": "+108163236405",
+              "phone": "+15559665947",
               "tags": [
                 "keyword:social",
                 "audit call submitted",
@@ -2729,10 +2737,10 @@
           ],
           "contact": {
             "id": "QGBK4PP0ZoMgtNUImwYm",
-            "name": "Samuel Akinwande",
+            "name": "Taylor Collins",
             "companyName": null,
             "email": "tech@gogosrealestate.com",
-            "phone": "+108163236405",
+            "phone": "+15559665947",
             "tags": [
               "keyword:social",
               "audit call submitted",
@@ -80114,28 +80122,38 @@
       ],
       "conversationsAll": [
         {
+          "id": "xJBmuq6cAoiW3j2IZgld",
+          "lastMessageDate": 1797887564726,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "KHRW5tErGPbvBL8tDZwv",
-          "lastMessageDate": 1797704783599,
+          "lastMessageDate": 1797884058100,
           "type": "TYPE_PHONE"
         },
         {
           "id": "UCZItkPH7Qr41HUm7V9I",
-          "lastMessageDate": 1797622565747,
+          "lastMessageDate": 1797881776083,
           "type": "TYPE_PHONE"
         },
         {
           "id": "l3fEMcHSvTEObhXAvBwL",
-          "lastMessageDate": 1797616574147,
+          "lastMessageDate": 1797878685396,
           "type": "TYPE_PHONE"
         },
         {
           "id": "MVln42pokSmVr0TBNj24",
-          "lastMessageDate": 1797607695418,
+          "lastMessageDate": 1797866877366,
           "type": "TYPE_PHONE"
         },
         {
           "id": "zGlAXBRwjA3rdFHw9YkH",
-          "lastMessageDate": 1797603850228,
+          "lastMessageDate": 1797863051955,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "7bf3j1fhsIhzVslBCR95",
+          "lastMessageDate": 1797862393719,
           "type": "TYPE_PHONE"
         },
         {
@@ -80151,16 +80169,6 @@
         {
           "id": "igFsirsUqRFuYQSTVAJX",
           "lastMessageDate": 1797541388749,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "xJBmuq6cAoiW3j2IZgld",
-          "lastMessageDate": 1797538403486,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "7bf3j1fhsIhzVslBCR95",
-          "lastMessageDate": 1797528202491,
           "type": "TYPE_PHONE"
         },
         {
@@ -80614,28 +80622,38 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "xJBmuq6cAoiW3j2IZgld",
+          "lastMessageDate": 1797887564726,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "KHRW5tErGPbvBL8tDZwv",
-          "lastMessageDate": 1797704783599,
+          "lastMessageDate": 1797884058100,
           "type": "TYPE_PHONE"
         },
         {
           "id": "UCZItkPH7Qr41HUm7V9I",
-          "lastMessageDate": 1797622565747,
+          "lastMessageDate": 1797881776083,
           "type": "TYPE_PHONE"
         },
         {
           "id": "l3fEMcHSvTEObhXAvBwL",
-          "lastMessageDate": 1797616574147,
+          "lastMessageDate": 1797878685396,
           "type": "TYPE_PHONE"
         },
         {
           "id": "MVln42pokSmVr0TBNj24",
-          "lastMessageDate": 1797607695418,
+          "lastMessageDate": 1797866877366,
           "type": "TYPE_PHONE"
         },
         {
           "id": "zGlAXBRwjA3rdFHw9YkH",
-          "lastMessageDate": 1797603850228,
+          "lastMessageDate": 1797863051955,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "7bf3j1fhsIhzVslBCR95",
+          "lastMessageDate": 1797862393719,
           "type": "TYPE_PHONE"
         },
         {
@@ -80651,16 +80669,6 @@
         {
           "id": "igFsirsUqRFuYQSTVAJX",
           "lastMessageDate": 1797541388749,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "xJBmuq6cAoiW3j2IZgld",
-          "lastMessageDate": 1797538403486,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "7bf3j1fhsIhzVslBCR95",
-          "lastMessageDate": 1797528202491,
           "type": "TYPE_PHONE"
         },
         {
@@ -81121,7 +81129,7 @@
       "manualSms": 21,
       "autoSms": 77,
       "manualEmail": 12,
-      "autoEmail": 311,
+      "autoEmail": 309,
       "byDay": [
         {
           "date": "2026-04-24",
@@ -81364,14 +81372,6 @@
           "autoEmail": 1
         },
         {
-          "date": "2026-08-14",
-          "calls": 0,
-          "manualSms": 0,
-          "autoSms": 0,
-          "manualEmail": 0,
-          "autoEmail": 1
-        },
-        {
           "date": "2026-08-17",
           "calls": 0,
           "manualSms": 0,
@@ -81465,7 +81465,7 @@
           "manualSms": 1,
           "autoSms": 0,
           "manualEmail": 1,
-          "autoEmail": 1
+          "autoEmail": 0
         },
         {
           "date": "2026-09-14",
