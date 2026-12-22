@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-22T03:05:15.625Z",
+  "syncedAt": "2026-12-22T11:04:56.066Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -80122,6 +80122,11 @@
       ],
       "conversationsAll": [
         {
+          "id": "EzrhOzHYPQTSZD9xxFI3",
+          "lastMessageDate": 1797924279945,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "qDKbcRwB2fZTY7P9hQNo",
           "lastMessageDate": 1797904343879,
           "type": "TYPE_PHONE"
@@ -80618,7 +80623,7 @@
         },
         {
           "id": "EzrhOzHYPQTSZD9xxFI3",
-          "lastMessageDate": 1793813320967,
+          "lastMessageDate": 1797924279945,
           "type": "TYPE_PHONE"
         },
         {
@@ -81114,11 +81119,6 @@
         {
           "id": "f1f5C7y68F2PavMWSDhi",
           "lastMessageDate": 1793842327683,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "EzrhOzHYPQTSZD9xxFI3",
-          "lastMessageDate": 1793813320967,
           "type": "TYPE_PHONE"
         }
       ]
