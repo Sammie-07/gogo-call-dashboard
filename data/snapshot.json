@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T13:13:45.283Z",
+  "syncedAt": "2026-12-25T19:37:20.980Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -8,7 +8,7 @@
       "manualSms": 396,
       "autoSms": 290,
       "manualEmail": 100,
-      "autoEmail": 2772,
+      "autoEmail": 2783,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -1633,6 +1633,14 @@
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 4
+        },
+        {
+          "date": "2026-12-25",
+          "calls": 0,
+          "manualSms": 0,
+          "autoSms": 0,
+          "manualEmail": 0,
+          "autoEmail": 11
         }
       ],
       "opportunities": [
@@ -80171,6 +80179,26 @@
       ],
       "conversationsAll": [
         {
+          "id": "UCZItkPH7Qr41HUm7V9I",
+          "lastMessageDate": 1798225456910,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "l3fEMcHSvTEObhXAvBwL",
+          "lastMessageDate": 1798221364460,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "zGlAXBRwjA3rdFHw9YkH",
+          "lastMessageDate": 1798208653298,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "7bf3j1fhsIhzVslBCR95",
+          "lastMessageDate": 1798207990019,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "qDKbcRwB2fZTY7P9hQNo",
           "lastMessageDate": 1798146062511,
           "type": "TYPE_PHONE"
@@ -80183,11 +80211,6 @@
         {
           "id": "EzrhOzHYPQTSZD9xxFI3",
           "lastMessageDate": 1798012601694,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "l3fEMcHSvTEObhXAvBwL",
-          "lastMessageDate": 1797965175855,
           "type": "TYPE_PHONE"
         },
         {
@@ -80306,23 +80329,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "UCZItkPH7Qr41HUm7V9I",
-          "lastMessageDate": 1797881776083,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "MVln42pokSmVr0TBNj24",
           "lastMessageDate": 1797866877366,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "zGlAXBRwjA3rdFHw9YkH",
-          "lastMessageDate": 1797863051955,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "7bf3j1fhsIhzVslBCR95",
-          "lastMessageDate": 1797862393719,
           "type": "TYPE_PHONE"
         },
         {
@@ -80671,6 +80679,26 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "UCZItkPH7Qr41HUm7V9I",
+          "lastMessageDate": 1798225456910,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "l3fEMcHSvTEObhXAvBwL",
+          "lastMessageDate": 1798221364460,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "zGlAXBRwjA3rdFHw9YkH",
+          "lastMessageDate": 1798208653298,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "7bf3j1fhsIhzVslBCR95",
+          "lastMessageDate": 1798207990019,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "qDKbcRwB2fZTY7P9hQNo",
           "lastMessageDate": 1798146062511,
           "type": "TYPE_PHONE"
@@ -80683,11 +80711,6 @@
         {
           "id": "EzrhOzHYPQTSZD9xxFI3",
           "lastMessageDate": 1798012601694,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "l3fEMcHSvTEObhXAvBwL",
-          "lastMessageDate": 1797965175855,
           "type": "TYPE_PHONE"
         },
         {
@@ -80806,23 +80829,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "UCZItkPH7Qr41HUm7V9I",
-          "lastMessageDate": 1797881776083,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "MVln42pokSmVr0TBNj24",
           "lastMessageDate": 1797866877366,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "zGlAXBRwjA3rdFHw9YkH",
-          "lastMessageDate": 1797863051955,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "7bf3j1fhsIhzVslBCR95",
-          "lastMessageDate": 1797862393719,
           "type": "TYPE_PHONE"
         },
         {
