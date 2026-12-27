@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-27T15:56:09.734Z",
+  "syncedAt": "2026-12-27T20:27:15.585Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
-      "calls": 190,
-      "talkTimeMinutes": 194,
-      "manualSms": 396,
-      "autoSms": 290,
+      "calls": 186,
+      "talkTimeMinutes": 179,
+      "manualSms": 394,
+      "autoSms": 288,
       "manualEmail": 100,
-      "autoEmail": 2784,
+      "autoEmail": 2758,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -256,7 +256,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 10
+          "autoEmail": 8
         },
         {
           "date": "2026-04-25",
@@ -280,7 +280,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 20
+          "autoEmail": 18
         },
         {
           "date": "2026-04-28",
@@ -320,7 +320,7 @@
           "manualSms": 0,
           "autoSms": 4,
           "manualEmail": 0,
-          "autoEmail": 14
+          "autoEmail": 12
         },
         {
           "date": "2026-05-04",
@@ -336,7 +336,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 8
+          "autoEmail": 6
         },
         {
           "date": "2026-05-06",
@@ -360,7 +360,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-05-11",
@@ -392,7 +392,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-05-16",
@@ -408,7 +408,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-05-20",
@@ -420,11 +420,11 @@
         },
         {
           "date": "2026-05-21",
-          "calls": 2,
+          "calls": 0,
           "manualSms": 0,
-          "autoSms": 2,
+          "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-05-23",
@@ -433,14 +433,6 @@
           "autoSms": 4,
           "manualEmail": 0,
           "autoEmail": 8
-        },
-        {
-          "date": "2026-05-25",
-          "calls": 0,
-          "manualSms": 2,
-          "autoSms": 0,
-          "manualEmail": 0,
-          "autoEmail": 0
         },
         {
           "date": "2026-05-26",
@@ -980,11 +972,11 @@
         },
         {
           "date": "2026-09-10",
-          "calls": 4,
+          "calls": 2,
           "manualSms": 4,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 22
+          "autoEmail": 20
         },
         {
           "date": "2026-09-11",
@@ -1024,7 +1016,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-09-18",
@@ -1072,7 +1064,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-09-25",
@@ -1104,7 +1096,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 4
+          "autoEmail": 2
         },
         {
           "date": "2026-10-05",
@@ -1128,7 +1120,7 @@
           "manualSms": 6,
           "autoSms": 6,
           "manualEmail": 4,
-          "autoEmail": 16
+          "autoEmail": 14
         },
         {
           "date": "2026-10-09",
@@ -1644,6 +1636,99 @@
         }
       ],
       "opportunities": [
+        {
+          "id": "VZL9gzvWuxTStFIw6K7u",
+          "name": "Real Estate Coach/ Melissa Thompson",
+          "monetaryValue": 0,
+          "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+          "pipelineStageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+          "pipelineStageUId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+          "assignedTo": "C7PplofCN88pv8MTTiZT",
+          "status": "open",
+          "source": null,
+          "lastStatusChangeAt": "2026-12-27T16:47:22.828Z",
+          "lastStageChangeAt": "2026-12-27T16:47:22.828Z",
+          "createdAt": "2026-12-27T16:47:22.828Z",
+          "updatedAt": "2026-12-27T16:47:26.076Z",
+          "forecastProbability": null,
+          "effectiveProbability": 31.25,
+          "contactId": "rfMgYtITU04TrNdKLO8h",
+          "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
+          "customFields": [],
+          "lostReasonId": null,
+          "followers": [],
+          "stageTime": {
+            "eventCount": 0,
+            "totalTimeSpentMs": 0,
+            "stages": [
+              {
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+                "lastEventStartTime": 1798390042828,
+                "currentVirtualStart": 1798390042828
+              }
+            ],
+            "currentStage": {
+              "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+              "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+              "enteredAt": 1798390042828,
+              "closedMs": 0,
+              "virtualStart": 1798390042828
+            }
+          },
+          "relations": [
+            {
+              "associationId": "OPPORTUNITIES_CONTACTS_ASSOCIATION",
+              "relationId": "VZL9gzvWuxTStFIw6K7u",
+              "primary": true,
+              "objectKey": "contact",
+              "recordId": "rfMgYtITU04TrNdKLO8h",
+              "fullName": "Real Estate Coach/ Melissa Thompson",
+              "contactName": "Real Estate Coach/ Melissa Thompson",
+              "companyName": null,
+              "email": "melissa@yourkeytomemphis.com",
+              "phone": "+19012302610",
+              "tags": [
+                "general application",
+                "triage",
+                "aa call booked",
+                "wcy - kajabi",
+                "keyword:community",
+                "new lead",
+                "assigned to natalia"
+              ],
+              "attributed": null
+            }
+          ],
+          "contact": {
+            "id": "rfMgYtITU04TrNdKLO8h",
+            "name": "Real Estate Coach/ Melissa Thompson",
+            "companyName": null,
+            "email": "melissa@yourkeytomemphis.com",
+            "phone": "+19012302610",
+            "tags": [
+              "general application",
+              "triage",
+              "aa call booked",
+              "wcy - kajabi",
+              "keyword:community",
+              "new lead",
+              "assigned to natalia"
+            ],
+            "score": []
+          },
+          "sort": [
+            1798390042828,
+            "VZL9gzvWuxTStFIw6K7u"
+          ],
+          "attributions": [
+            {
+              "utmSessionSource": "CRM UI",
+              "isFirst": true,
+              "medium": "csv_import"
+            }
+          ]
+        },
         {
           "id": "pya9XqtperYoLLnEWYdw",
           "name": "Nikki Sanz",
@@ -80179,6 +80264,11 @@
       ],
       "conversationsAll": [
         {
+          "id": "tvE94wPzLlYywVzGsCvY",
+          "lastMessageDate": 1798388172755,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "MKqro63ZzPoyCJLLmvWK",
           "lastMessageDate": 1798339769415,
           "type": "TYPE_PHONE"
@@ -80674,8 +80764,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "f1f5C7y68F2PavMWSDhi",
-          "lastMessageDate": 1793842327683,
+          "id": "tvE94wPzLlYywVzGsCvY",
+          "lastMessageDate": 1798388172755,
           "type": "TYPE_PHONE"
         },
         {
@@ -81171,11 +81261,6 @@
         {
           "id": "pXdontGoK64ulGy9fzU2",
           "lastMessageDate": 1793887929702,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "f1f5C7y68F2PavMWSDhi",
-          "lastMessageDate": 1793842327683,
           "type": "TYPE_PHONE"
         }
       ]
