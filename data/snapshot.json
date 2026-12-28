@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-28T07:49:19.779Z",
+  "syncedAt": "2026-12-28T18:41:43.384Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
-      "calls": 186,
-      "talkTimeMinutes": 179,
-      "manualSms": 394,
-      "autoSms": 288,
-      "manualEmail": 100,
-      "autoEmail": 2758,
+      "calls": 188,
+      "talkTimeMinutes": 181,
+      "manualSms": 396,
+      "autoSms": 294,
+      "manualEmail": 102,
+      "autoEmail": 2766,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -1633,6 +1633,14 @@
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 12
+        },
+        {
+          "date": "2026-12-28",
+          "calls": 2,
+          "manualSms": 2,
+          "autoSms": 6,
+          "manualEmail": 2,
+          "autoEmail": 8
         }
       ],
       "opportunities": [
@@ -1641,40 +1649,50 @@
           "name": "Real Estate Coach/ Melissa Thompson",
           "monetaryValue": 0,
           "pipelineId": "4ODbBsC9MIjSBtnIOETl",
-          "pipelineStageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
-          "pipelineStageUId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+          "pipelineStageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
+          "pipelineStageUId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
           "assignedTo": "C7PplofCN88pv8MTTiZT",
           "status": "open",
           "source": null,
           "lastStatusChangeAt": "2026-12-27T16:47:22.828Z",
-          "lastStageChangeAt": "2026-12-27T16:47:22.828Z",
+          "lastStageChangeAt": "2026-12-28T15:27:54.762Z",
           "createdAt": "2026-12-27T16:47:22.828Z",
-          "updatedAt": "2026-12-27T16:47:26.076Z",
+          "updatedAt": "2026-12-28T15:27:54.773Z",
           "forecastProbability": null,
-          "effectiveProbability": 31.25,
+          "effectiveProbability": 43.75,
           "contactId": "rfMgYtITU04TrNdKLO8h",
           "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
           "customFields": [],
           "lostReasonId": null,
           "followers": [],
           "stageTime": {
-            "eventCount": 0,
-            "totalTimeSpentMs": 0,
             "stages": [
               {
-                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
-                "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+                "totalTimeSpentMs": 81631934,
                 "lastEventStartTime": 1798390042828,
-                "currentVirtualStart": 1798390042828
+                "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+                "eventCount": 1,
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "lastEventId": "VZL9gzvWuxTStFIw6K7u:69d52413-33a0-41bf-a5e4-9193e06381bb:1798471674762",
+                "lastEventTimeSpentMs": 81631934,
+                "lastEventEndTime": 1798471674762
+              },
+              {
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "currentVirtualStart": 1798471674762,
+                "lastEventStartTime": 1798471674762,
+                "stageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46"
               }
             ],
             "currentStage": {
               "pipelineId": "4ODbBsC9MIjSBtnIOETl",
-              "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
-              "enteredAt": 1798390042828,
               "closedMs": 0,
-              "virtualStart": 1798390042828
-            }
+              "stageId": "9af4ce40-5d59-4bbc-bb7a-a035ad6c0a46",
+              "enteredAt": 1798471674762,
+              "virtualStart": 1798471674762
+            },
+            "totalTimeSpentMs": 81631934,
+            "eventCount": 1
           },
           "relations": [
             {
@@ -1695,7 +1713,8 @@
                 "wcy - kajabi",
                 "keyword:community",
                 "new lead",
-                "assigned to natalia"
+                "assigned to natalia",
+                "lead called"
               ],
               "attributed": null
             }
@@ -1713,7 +1732,8 @@
               "wcy - kajabi",
               "keyword:community",
               "new lead",
-              "assigned to natalia"
+              "assigned to natalia",
+              "lead called"
             ],
             "score": []
           },
@@ -80264,38 +80284,43 @@
       ],
       "conversationsAll": [
         {
+          "id": "l3fEMcHSvTEObhXAvBwL",
+          "lastMessageDate": 1798483086220,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "tvE94wPzLlYywVzGsCvY",
+          "lastMessageDate": 1798471677954,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "KwFnN0p9CQSZtp3Vhx9i",
+          "lastMessageDate": 1798471419174,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "MKqro63ZzPoyCJLLmvWK",
+          "lastMessageDate": 1798469524951,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "zGlAXBRwjA3rdFHw9YkH",
+          "lastMessageDate": 1798467855194,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "7bf3j1fhsIhzVslBCR95",
+          "lastMessageDate": 1798467478071,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "Q9LfdjdnEzhv2S8lPK4a",
           "lastMessageDate": 1798404770543,
           "type": "TYPE_PHONE"
         },
         {
-          "id": "tvE94wPzLlYywVzGsCvY",
-          "lastMessageDate": 1798388172755,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "MKqro63ZzPoyCJLLmvWK",
-          "lastMessageDate": 1798339769415,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "UCZItkPH7Qr41HUm7V9I",
           "lastMessageDate": 1798227359291,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "l3fEMcHSvTEObhXAvBwL",
-          "lastMessageDate": 1798221364460,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "zGlAXBRwjA3rdFHw9YkH",
-          "lastMessageDate": 1798208653298,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "7bf3j1fhsIhzVslBCR95",
-          "lastMessageDate": 1798207990019,
           "type": "TYPE_PHONE"
         },
         {
@@ -80681,11 +80706,6 @@
         {
           "id": "kGoCzLVeT2aiDYSk8USC",
           "lastMessageDate": 1795097743510,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "KwFnN0p9CQSZtp3Vhx9i",
-          "lastMessageDate": 1795096770803,
           "type": "TYPE_PHONE"
         },
         {
@@ -80764,38 +80784,43 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "l3fEMcHSvTEObhXAvBwL",
+          "lastMessageDate": 1798483086220,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "tvE94wPzLlYywVzGsCvY",
+          "lastMessageDate": 1798471677954,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "KwFnN0p9CQSZtp3Vhx9i",
+          "lastMessageDate": 1798471419174,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "MKqro63ZzPoyCJLLmvWK",
+          "lastMessageDate": 1798469524951,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "zGlAXBRwjA3rdFHw9YkH",
+          "lastMessageDate": 1798467855194,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "7bf3j1fhsIhzVslBCR95",
+          "lastMessageDate": 1798467478071,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "Q9LfdjdnEzhv2S8lPK4a",
           "lastMessageDate": 1798404770543,
           "type": "TYPE_PHONE"
         },
         {
-          "id": "tvE94wPzLlYywVzGsCvY",
-          "lastMessageDate": 1798388172755,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "MKqro63ZzPoyCJLLmvWK",
-          "lastMessageDate": 1798339769415,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "UCZItkPH7Qr41HUm7V9I",
           "lastMessageDate": 1798227359291,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "l3fEMcHSvTEObhXAvBwL",
-          "lastMessageDate": 1798221364460,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "zGlAXBRwjA3rdFHw9YkH",
-          "lastMessageDate": 1798208653298,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "7bf3j1fhsIhzVslBCR95",
-          "lastMessageDate": 1798207990019,
           "type": "TYPE_PHONE"
         },
         {
@@ -81181,11 +81206,6 @@
         {
           "id": "kGoCzLVeT2aiDYSk8USC",
           "lastMessageDate": 1795097743510,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "KwFnN0p9CQSZtp3Vhx9i",
-          "lastMessageDate": 1795096770803,
           "type": "TYPE_PHONE"
         },
         {
