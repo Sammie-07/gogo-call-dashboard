@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T18:41:43.384Z",
+  "syncedAt": "2026-12-29T02:14:10.184Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -8,7 +8,7 @@
       "manualSms": 396,
       "autoSms": 294,
       "manualEmail": 102,
-      "autoEmail": 2766,
+      "autoEmail": 2768,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -1640,7 +1640,7 @@
           "manualSms": 2,
           "autoSms": 6,
           "manualEmail": 2,
-          "autoEmail": 8
+          "autoEmail": 10
         }
       ],
       "opportunities": [
@@ -80284,6 +80284,16 @@
       ],
       "conversationsAll": [
         {
+          "id": "qDKbcRwB2fZTY7P9hQNo",
+          "lastMessageDate": 1798491771905,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "UCZItkPH7Qr41HUm7V9I",
+          "lastMessageDate": 1798486560802,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "l3fEMcHSvTEObhXAvBwL",
           "lastMessageDate": 1798483086220,
           "type": "TYPE_PHONE"
@@ -80316,16 +80326,6 @@
         {
           "id": "Q9LfdjdnEzhv2S8lPK4a",
           "lastMessageDate": 1798404770543,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "UCZItkPH7Qr41HUm7V9I",
-          "lastMessageDate": 1798227359291,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "qDKbcRwB2fZTY7P9hQNo",
-          "lastMessageDate": 1798146062511,
           "type": "TYPE_PHONE"
         },
         {
@@ -80784,6 +80784,16 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "qDKbcRwB2fZTY7P9hQNo",
+          "lastMessageDate": 1798491771905,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "UCZItkPH7Qr41HUm7V9I",
+          "lastMessageDate": 1798486560802,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "l3fEMcHSvTEObhXAvBwL",
           "lastMessageDate": 1798483086220,
           "type": "TYPE_PHONE"
@@ -80816,16 +80826,6 @@
         {
           "id": "Q9LfdjdnEzhv2S8lPK4a",
           "lastMessageDate": 1798404770543,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "UCZItkPH7Qr41HUm7V9I",
-          "lastMessageDate": 1798227359291,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "qDKbcRwB2fZTY7P9hQNo",
-          "lastMessageDate": 1798146062511,
           "type": "TYPE_PHONE"
         },
         {
