@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-30T00:11:56.631Z",
+  "syncedAt": "2026-12-30T07:41:36.531Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
-      "calls": 186,
-      "talkTimeMinutes": 179,
+      "calls": 184,
+      "talkTimeMinutes": 178,
       "manualSms": 400,
       "autoSms": 296,
       "manualEmail": 104,
-      "autoEmail": 2836,
+      "autoEmail": 2828,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -1188,7 +1188,7 @@
         },
         {
           "date": "2026-10-08",
-          "calls": 12,
+          "calls": 10,
           "manualSms": 6,
           "autoSms": 6,
           "manualEmail": 4,
@@ -1248,7 +1248,7 @@
           "manualSms": 4,
           "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 20
+          "autoEmail": 18
         },
         {
           "date": "2026-10-16",
@@ -1296,7 +1296,7 @@
           "manualSms": 0,
           "autoSms": 2,
           "manualEmail": 2,
-          "autoEmail": 32
+          "autoEmail": 30
         },
         {
           "date": "2026-10-23",
@@ -1336,7 +1336,7 @@
           "manualSms": 16,
           "autoSms": 2,
           "manualEmail": 2,
-          "autoEmail": 60
+          "autoEmail": 58
         },
         {
           "date": "2026-10-30",
@@ -1376,7 +1376,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 38
+          "autoEmail": 36
         },
         {
           "date": "2026-11-06",
@@ -1724,6 +1724,98 @@
         }
       ],
       "opportunities": [
+        {
+          "id": "lGvDAuXTJbliUJcwlstE",
+          "name": "Nancy Warner",
+          "monetaryValue": 0,
+          "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+          "pipelineStageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+          "pipelineStageUId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+          "assignedTo": "C7PplofCN88pv8MTTiZT",
+          "status": "open",
+          "source": null,
+          "lastStatusChangeAt": "2026-12-30T05:32:22.797Z",
+          "lastStageChangeAt": "2026-12-30T05:32:22.797Z",
+          "createdAt": "2026-12-30T05:32:22.797Z",
+          "updatedAt": "2026-12-30T05:32:22.797Z",
+          "forecastProbability": null,
+          "effectiveProbability": 31.25,
+          "contactId": "ZlJS23EyJa2cS2SRA33e",
+          "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
+          "customFields": [],
+          "lostReasonId": null,
+          "followers": [],
+          "stageTime": {
+            "eventCount": 0,
+            "totalTimeSpentMs": 0,
+            "stages": [
+              {
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+                "lastEventStartTime": 1798608742797,
+                "currentVirtualStart": 1798608742797
+              }
+            ],
+            "currentStage": {
+              "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+              "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+              "enteredAt": 1798608742797,
+              "closedMs": 0,
+              "virtualStart": 1798608742797
+            }
+          },
+          "relations": [
+            {
+              "associationId": "OPPORTUNITIES_CONTACTS_ASSOCIATION",
+              "relationId": "lGvDAuXTJbliUJcwlstE",
+              "primary": true,
+              "objectKey": "contact",
+              "recordId": "ZlJS23EyJa2cS2SRA33e",
+              "fullName": "Nancy Warner",
+              "contactName": "Nancy Warner",
+              "companyName": null,
+              "email": "nancy@foxcitieslistings.com",
+              "phone": null,
+              "tags": [
+                "keyword:community",
+                "new lead",
+                "assigned to natalia"
+              ],
+              "attributed": null
+            }
+          ],
+          "contact": {
+            "id": "ZlJS23EyJa2cS2SRA33e",
+            "name": "Nancy Warner",
+            "companyName": null,
+            "email": "nancy@foxcitieslistings.com",
+            "phone": null,
+            "tags": [
+              "keyword:community",
+              "new lead",
+              "assigned to natalia"
+            ],
+            "score": []
+          },
+          "sort": [
+            1798608742797,
+            "lGvDAuXTJbliUJcwlstE"
+          ],
+          "attributions": [
+            {
+              "utmSessionSource": "Social media",
+              "medium": "instagram",
+              "mediumId": "786455173800534",
+              "isFirst": true
+            },
+            {
+              "utmSessionSource": "Social media",
+              "medium": "instagram",
+              "mediumId": "786455173800534",
+              "isLast": true
+            }
+          ]
+        },
         {
           "id": "VZL9gzvWuxTStFIw6K7u",
           "name": "Real Estate Coach/ Melissa Thompson",
@@ -80299,6 +80391,39 @@
           "assignedUserId": "C7PplofCN88pv8MTTiZT",
           "address": "https://zoom.us/j/98827914664",
           "calendarId": "8kLbo3OukoeNXebq8B4b",
+          "contactId": "PZ9l1bBBbUWwTNf9LKzH",
+          "dateAdded": "2026-12-30T03:56:17.000Z",
+          "dateUpdated": "2026-12-30T03:56:17.000Z",
+          "endTime": "2027-01-07T16:00:00-05:00",
+          "id": "hw2UJbmTarvAjJHs5bPc",
+          "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
+          "startTime": "2027-01-07T15:00:00-05:00",
+          "title": "GGTC Onboarding Call - Debbie Brannon",
+          "assignedResources": [],
+          "isRecurring": false,
+          "createdBy": {
+            "source": "booking_widget",
+            "userId": null
+          },
+          "appointmentMeta": {
+            "defaultFormDetails": {
+              "email": "deb2buyorsellhomes@aol.com",
+              "firstName": "Debbie",
+              "lastName": "Brannon",
+              "phone": "+14088321362"
+            },
+            "slotType": "default"
+          },
+          "deleted": false
+        },
+        {
+          "appointmentStatus": "confirmed",
+          "appoinmentStatus": "confirmed",
+          "statusId": "noajVfGIH8TGrjfQ6B3m",
+          "state": "active",
+          "assignedUserId": "C7PplofCN88pv8MTTiZT",
+          "address": "https://zoom.us/j/98827914664",
+          "calendarId": "8kLbo3OukoeNXebq8B4b",
           "contactId": "qjCfnerAqJ2MkJEtHvYc",
           "dateAdded": "2026-12-19T10:36:19.000Z",
           "dateUpdated": "2026-12-19T10:36:19.000Z",
@@ -80364,6 +80489,11 @@
       ],
       "conversationsAll": [
         {
+          "id": "TQIWQWfCdxmQ0Q4VhPun",
+          "lastMessageDate": 1798606863847,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "R1ekL0Z2SZDgwX0YHkaZ",
           "lastMessageDate": 1798568463912,
           "type": "TYPE_PHONE"
@@ -80859,8 +80989,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "Er4YMBiZPSmTj8EOjR5x",
-          "lastMessageDate": 1793887943962,
+          "id": "TQIWQWfCdxmQ0Q4VhPun",
+          "lastMessageDate": 1798606863847,
           "type": "TYPE_PHONE"
         },
         {
@@ -81356,11 +81486,6 @@
         {
           "id": "4fxczLRb8Z9ijIUdm1nv",
           "lastMessageDate": 1793887952222,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "Er4YMBiZPSmTj8EOjR5x",
-          "lastMessageDate": 1793887943962,
           "type": "TYPE_PHONE"
         }
       ]
