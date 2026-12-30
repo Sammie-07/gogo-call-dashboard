@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-30T15:51:45.668Z",
+  "syncedAt": "2026-12-30T21:52:30.270Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -8,7 +8,7 @@
       "manualSms": 402,
       "autoSms": 296,
       "manualEmail": 104,
-      "autoEmail": 2828,
+      "autoEmail": 2826,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -1336,7 +1336,7 @@
           "manualSms": 16,
           "autoSms": 2,
           "manualEmail": 2,
-          "autoEmail": 58
+          "autoEmail": 56
         },
         {
           "date": "2026-10-30",
@@ -1737,40 +1737,50 @@
           "name": "Nancy Warner",
           "monetaryValue": 0,
           "pipelineId": "4ODbBsC9MIjSBtnIOETl",
-          "pipelineStageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
-          "pipelineStageUId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+          "pipelineStageId": "d36cd537-38db-4b60-887f-b54b6f8ddfbd",
+          "pipelineStageUId": "d36cd537-38db-4b60-887f-b54b6f8ddfbd",
           "assignedTo": "C7PplofCN88pv8MTTiZT",
           "status": "open",
           "source": null,
           "lastStatusChangeAt": "2026-12-30T05:32:22.797Z",
-          "lastStageChangeAt": "2026-12-30T05:32:22.797Z",
+          "lastStageChangeAt": "2026-12-30T16:37:09.281Z",
           "createdAt": "2026-12-30T05:32:22.797Z",
-          "updatedAt": "2026-12-30T05:32:22.797Z",
+          "updatedAt": "2026-12-30T16:37:09.284Z",
           "forecastProbability": null,
-          "effectiveProbability": 31.25,
+          "effectiveProbability": 12.5,
           "contactId": "ZlJS23EyJa2cS2SRA33e",
           "locationId": "QlkIIX2Bzqdl4Tvxh1Wy",
           "customFields": [],
           "lostReasonId": null,
           "followers": [],
           "stageTime": {
-            "eventCount": 0,
-            "totalTimeSpentMs": 0,
             "stages": [
               {
-                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
-                "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+                "totalTimeSpentMs": 39886484,
                 "lastEventStartTime": 1798608742797,
-                "currentVirtualStart": 1798608742797
+                "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
+                "eventCount": 1,
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "lastEventId": "lGvDAuXTJbliUJcwlstE:69d52413-33a0-41bf-a5e4-9193e06381bb:1798648629281",
+                "lastEventTimeSpentMs": 39886484,
+                "lastEventEndTime": 1798648629281
+              },
+              {
+                "pipelineId": "4ODbBsC9MIjSBtnIOETl",
+                "currentVirtualStart": 1798648629281,
+                "lastEventStartTime": 1798648629281,
+                "stageId": "d36cd537-38db-4b60-887f-b54b6f8ddfbd"
               }
             ],
             "currentStage": {
               "pipelineId": "4ODbBsC9MIjSBtnIOETl",
-              "stageId": "69d52413-33a0-41bf-a5e4-9193e06381bb",
-              "enteredAt": 1798608742797,
               "closedMs": 0,
-              "virtualStart": 1798608742797
-            }
+              "stageId": "d36cd537-38db-4b60-887f-b54b6f8ddfbd",
+              "enteredAt": 1798648629281,
+              "virtualStart": 1798648629281
+            },
+            "totalTimeSpentMs": 39886484,
+            "eventCount": 1
           },
           "relations": [
             {
@@ -1812,15 +1822,15 @@
           "attributions": [
             {
               "utmSessionSource": "Social media",
+              "isFirst": true,
               "medium": "instagram",
-              "mediumId": "786455173800534",
-              "isFirst": true
+              "mediumId": "786455173800534"
             },
             {
               "utmSessionSource": "Social media",
+              "isLast": true,
               "medium": "instagram",
-              "mediumId": "786455173800534",
-              "isLast": true
+              "mediumId": "786455173800534"
             }
           ]
         },
@@ -80497,23 +80507,23 @@
       ],
       "conversationsAll": [
         {
+          "id": "TQIWQWfCdxmQ0Q4VhPun",
+          "lastMessageDate": 1798665659910,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "qDKbcRwB2fZTY7P9hQNo",
+          "lastMessageDate": 1798664524304,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "l3fEMcHSvTEObhXAvBwL",
           "lastMessageDate": 1798645320968,
           "type": "TYPE_PHONE"
         },
         {
-          "id": "TQIWQWfCdxmQ0Q4VhPun",
-          "lastMessageDate": 1798606863847,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "R1ekL0Z2SZDgwX0YHkaZ",
           "lastMessageDate": 1798568463912,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "qDKbcRwB2fZTY7P9hQNo",
-          "lastMessageDate": 1798564370690,
           "type": "TYPE_PHONE"
         },
         {
@@ -80997,23 +81007,23 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "TQIWQWfCdxmQ0Q4VhPun",
+          "lastMessageDate": 1798665659910,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "qDKbcRwB2fZTY7P9hQNo",
+          "lastMessageDate": 1798664524304,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "l3fEMcHSvTEObhXAvBwL",
           "lastMessageDate": 1798645320968,
           "type": "TYPE_PHONE"
         },
         {
-          "id": "TQIWQWfCdxmQ0Q4VhPun",
-          "lastMessageDate": 1798606863847,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "R1ekL0Z2SZDgwX0YHkaZ",
           "lastMessageDate": 1798568463912,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "qDKbcRwB2fZTY7P9hQNo",
-          "lastMessageDate": 1798564370690,
           "type": "TYPE_PHONE"
         },
         {
