@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T02:15:08.300Z",
+  "syncedAt": "2026-12-31T10:19:04.963Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -1726,6 +1726,14 @@
           "date": "2026-12-30",
           "calls": 0,
           "manualSms": 2,
+          "autoSms": 0,
+          "manualEmail": 0,
+          "autoEmail": 0
+        },
+        {
+          "date": "2026-12-31",
+          "calls": 0,
+          "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 0
@@ -80508,7 +80516,7 @@
       "conversationsAll": [
         {
           "id": "TQIWQWfCdxmQ0Q4VhPun",
-          "lastMessageDate": 1798682672873,
+          "lastMessageDate": 1798684380216,
           "type": "TYPE_PHONE"
         },
         {
@@ -81008,7 +81016,7 @@
         },
         {
           "id": "TQIWQWfCdxmQ0Q4VhPun",
-          "lastMessageDate": 1798682672873,
+          "lastMessageDate": 1798684380216,
           "type": "TYPE_PHONE"
         },
         {
