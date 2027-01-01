@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2027-01-01T16:27:13.332Z",
+  "syncedAt": "2027-01-01T22:35:15.190Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
@@ -8,7 +8,7 @@
       "manualSms": 402,
       "autoSms": 298,
       "manualEmail": 104,
-      "autoEmail": 2830,
+      "autoEmail": 2838,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -1744,7 +1744,7 @@
           "manualSms": 0,
           "autoSms": 0,
           "manualEmail": 0,
-          "autoEmail": 2
+          "autoEmail": 10
         }
       ],
       "opportunities": [
@@ -80523,6 +80523,16 @@
       ],
       "conversationsAll": [
         {
+          "id": "UCZItkPH7Qr41HUm7V9I",
+          "lastMessageDate": 1798832170010,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "l3fEMcHSvTEObhXAvBwL",
+          "lastMessageDate": 1798826433331,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "7bf3j1fhsIhzVslBCR95",
           "lastMessageDate": 1798813087873,
           "type": "TYPE_PHONE"
@@ -80548,18 +80558,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "l3fEMcHSvTEObhXAvBwL",
-          "lastMessageDate": 1798645320968,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "R1ekL0Z2SZDgwX0YHkaZ",
           "lastMessageDate": 1798568463912,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "UCZItkPH7Qr41HUm7V9I",
-          "lastMessageDate": 1798486560802,
           "type": "TYPE_PHONE"
         },
         {
@@ -81023,6 +81023,16 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "UCZItkPH7Qr41HUm7V9I",
+          "lastMessageDate": 1798832170010,
+          "type": "TYPE_PHONE"
+        },
+        {
+          "id": "l3fEMcHSvTEObhXAvBwL",
+          "lastMessageDate": 1798826433331,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "7bf3j1fhsIhzVslBCR95",
           "lastMessageDate": 1798813087873,
           "type": "TYPE_PHONE"
@@ -81048,18 +81058,8 @@
           "type": "TYPE_PHONE"
         },
         {
-          "id": "l3fEMcHSvTEObhXAvBwL",
-          "lastMessageDate": 1798645320968,
-          "type": "TYPE_PHONE"
-        },
-        {
           "id": "R1ekL0Z2SZDgwX0YHkaZ",
           "lastMessageDate": 1798568463912,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "UCZItkPH7Qr41HUm7V9I",
-          "lastMessageDate": 1798486560802,
           "type": "TYPE_PHONE"
         },
         {
