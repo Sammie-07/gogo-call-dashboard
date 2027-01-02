@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2027-01-02T11:09:40.669Z",
+  "syncedAt": "2027-01-02T17:58:45.271Z",
   "windowDays": 90,
   "callers": {
     "C7PplofCN88pv8MTTiZT": {
       "calls": 184,
       "talkTimeMinutes": 178,
       "manualSms": 402,
-      "autoSms": 298,
+      "autoSms": 300,
       "manualEmail": 104,
-      "autoEmail": 2838,
+      "autoEmail": 2836,
       "byDay": [
         {
           "date": "2024-02-28",
@@ -680,7 +680,7 @@
           "manualSms": 0,
           "autoSms": 2,
           "manualEmail": 0,
-          "autoEmail": 10
+          "autoEmail": 8
         },
         {
           "date": "2026-07-08",
@@ -1745,6 +1745,14 @@
           "autoSms": 0,
           "manualEmail": 0,
           "autoEmail": 10
+        },
+        {
+          "date": "2027-01-02",
+          "calls": 0,
+          "manualSms": 0,
+          "autoSms": 2,
+          "manualEmail": 0,
+          "autoEmail": 0
         }
       ],
       "opportunities": [
@@ -80523,6 +80531,11 @@
       ],
       "conversationsAll": [
         {
+          "id": "MVln42pokSmVr0TBNj24",
+          "lastMessageDate": 1798895180498,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "UCZItkPH7Qr41HUm7V9I",
           "lastMessageDate": 1798832170010,
           "type": "TYPE_PHONE"
@@ -80700,11 +80713,6 @@
         {
           "id": "KHRW5tErGPbvBL8tDZwv",
           "lastMessageDate": 1797884058100,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "MVln42pokSmVr0TBNj24",
-          "lastMessageDate": 1797866877366,
           "type": "TYPE_PHONE"
         },
         {
@@ -81023,6 +81031,11 @@
           "type": "TYPE_PHONE"
         },
         {
+          "id": "MVln42pokSmVr0TBNj24",
+          "lastMessageDate": 1798895180498,
+          "type": "TYPE_PHONE"
+        },
+        {
           "id": "UCZItkPH7Qr41HUm7V9I",
           "lastMessageDate": 1798832170010,
           "type": "TYPE_PHONE"
@@ -81200,11 +81213,6 @@
         {
           "id": "KHRW5tErGPbvBL8tDZwv",
           "lastMessageDate": 1797884058100,
-          "type": "TYPE_PHONE"
-        },
-        {
-          "id": "MVln42pokSmVr0TBNj24",
-          "lastMessageDate": 1797866877366,
           "type": "TYPE_PHONE"
         },
         {
